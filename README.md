@@ -110,6 +110,13 @@ The repository is licensed under the [MIT Licence](./LICENSE). Consult that file
 
 Gareth Ford Williams is a senior leader in accessibility and inclusive design and co-founder of Double FW Ltd. His work spans accessibility, UX, technical standards, assistive technology and inclusive media. At the BBC, he led accessibility and UX work and chaired standards governance, translating research and policy into practical guidance.
 
+## About the other important people without whom this repo would not exist
+Heather Hepburn is Head of Accessibility at Skyscanner, where she leads the company’s accessibility programme, including accessibility strategy, disability inclusion efforts, awareness raising, and the integration of accessibility into products and processes. She is also a co-founder of the Champions of Accessibility Network (CAN), a community that brings together accessibility professionals and advocates to share knowledge and drive accessibility practice across organisations and industries.
+
+Charlie Turrell is Accessibility Champions Manager and Stakeholder Engagement Lead for Digital Compliance at the UK Ministry of Justice, where they focus on engagement, culture change, and embedding digital accessibility across teams and professions. She is also a co-founder of the Champions of Accessibility Network (CAN), a global community that supports people building accessibility cultures and champion networks within their organisations by sharing knowledge, resources, and good practice.
+
+Ted Drake is the Head of Intuit Design System and Inclusive Design at Intuit, where he leads accessibility standards and inclusive design practices across products including QuickBooks, TurboTax, Credit Karma, and Mailchimp. He created and has written extensively about Intuit’s Accessibility Champions Program, a company-wide initiative that develops accessibility knowledge, leadership, and advocacy by enabling employees to become accessibility champions at different levels of expertise.
+
 ## About Double FW Ltd
 
 Double FW Ltd is a UK accessibility and inclusive design consultancy. It helps organisations build accessibility into strategy, governance, brands, products, content and services. Its public repositories provide practical guidance for people and AI-assisted workflows.
