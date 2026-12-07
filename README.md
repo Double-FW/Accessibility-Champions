@@ -7,8 +7,6 @@ Accessibility champions connect people, knowledge and everyday decisions. With l
 This knowledge base provides guidance for the people establishing and running those networks, and for AI agents helping them research, plan and review the work. It covers organisational culture, sponsorship, roles, resources, learning, community, reporting and continuous improvement.
 
 > “Culture eats compliance for breakfast.”
->
-> — Gareth Ford Williams
 
 Standards and evaluation remain essential. Culture influences whether people make time to act on them, ask for help and sustain improvements.
 
