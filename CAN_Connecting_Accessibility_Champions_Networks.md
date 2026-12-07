@@ -12,7 +12,7 @@ This document explains the value of that connection for executive sponsors, netw
 
 > “Culture eats compliance for breakfast.”
 >
-> — Gareth Ford Williams
+> — The Little Book of Accessibility
 
 A policy can establish an expectation. A standard can describe requirements. A test can identify certain failures. Culture influences whether people make time to act, ask for help, challenge an inaccessible decision and carry learning into the next piece of work.
 
