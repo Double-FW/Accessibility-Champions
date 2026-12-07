@@ -3,9 +3,9 @@
 This is an editorial routing guide, not an adopted operating model. Use the four sources together while preserving their separate purposes, evidence and authority. A programme coordinates capability and decisions; operational owners still deliver and remain accountable for their services.
 
 - [The Little Book of Accessibility](https://github.com/Double-FW/The-Little-Book-of-Accessibility)
-- https://github.com/Double-FW/Inclusion-and-Accessibility-Policy
-- https://github.com/Double-FW/AI-Accessibility-Maturity-Model
-- https://github.com/Double-FW/Accessibility-Champions
+- [Inclusion and Accessibility Policy] (https://github.com/Double-FW/Inclusion-and-Accessibility-Policy)
+- [AI Accessibility Maturity Model] (https://github.com/Double-FW/AI-Accessibility-Maturity-Model)
+- [Accessibility Champions] (https://github.com/Double-FW/Accessibility-Champions)
 
 
 ## Which resource supports which decision?
