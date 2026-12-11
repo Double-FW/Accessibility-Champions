@@ -14,6 +14,10 @@ use_case: "organizational_accessibility_maturity"
 
 ## Purpose
 
+## Repository summary
+
+A MIT-licensed knowledge base for establishing and sustaining accessibility champions networks, with governance, programme guidance, RAG resources, practical prompts and AI-agent safeguards.
+
 This file defines the intended governance and operating rails for AI assistants and automation that use this repository as a strategic knowledge base for accessibility champions network design.
 
 This file is for governance of agent behavior. It is not:
