@@ -16,6 +16,7 @@ Standards and evaluation remain essential. Culture influences whether people mak
 | Connect your managers and champions with a wider community | [Connecting networks through CAN](./CAN_Connecting_Accessibility_Champions_Networks.md) |
 | Learn from an attributed, adaptable programme example | [Intuit Accessibility Champions programme](./Programme-Examples/Intuit-Accessibility-Champions/README.md) and [runbook template](./Programme-Examples/Intuit-Accessibility-Champions/Programme-Design-Runbook-Template.md) |
 | Connect the network with wider accessibility programme decisions and reporting | [Programme Operating and Reporting Map](./Programme_Operating_and_Reporting_Map.md) |
+| Grow the network around customer and employee barriers | [Champions Resource Map](./Champions_Resource_Map.md) |
 | Find practical management activities and example AI prompts | [Programme Management Activities and Prompts](./Accessibility-Champions-RAG-and-Prompts/Programme_Management_Activities_and_Prompts.md) |
 | Use the repository with an AI assistant or agent | Read [AGENTS.md](./AGENTS.md), then the relevant current guidance |
 | Prepare material for retrieval-augmented generation (RAG) | Read the [RAG Reference](./Accessibility-Champions-RAG-and-Prompts/RAG_Reference.md) alongside [Source Coverage](./Accessibility-Champions-RAG-and-Prompts/Source_Coverage.md) and the snapshot note below |
@@ -40,7 +41,7 @@ It helps you explore:
 2. **Agree support and responsibilities.** Develop proposals for sponsorship, coordination, champion roles and protected capacity with the people who can authorise them.
 3. **Start with a manageable scope.** Plan recruitment, accessible onboarding, continuing learning and connections to existing workflows.
 4. **Build relationships inside and outside the organisation.** Create ways for champions to ask for help, share learning and engage with CAN.
-5. **Review and adapt.** Use the programme map to connect evidence, unresolved barriers and resource needs with accountable decisions.
+5. **Review and adapt.** Use the programme map to connect evidence, unresolved barriers and resource needs with accountable decisions. Use the [Champions Resource Map](./Champions_Resource_Map.md) to choose resources for the customer or employee experience your team is working on.
 
 Adapt the approach to your organisation’s brand, culture, size and maturity. Staffing ranges, budgets, time allocations, phase durations and meeting schedules in the source guidance are planning examples. Validate them locally; confirm current CAN membership or sponsorship terms directly with its organisers.
 
@@ -67,6 +68,7 @@ Start with [AGENTS.md](./AGENTS.md) for repository-specific operating guidance. 
 | Draft a network charter, role model, capacity proposal or learning plan | Network Guidance | Activities and Prompts |
 | Review engagement, peer support or connections beyond the organisation | CAN guidance | Network Guidance |
 | Draft programme reporting or clarify delivery handoffs | Programme Operating and Reporting Map | Network Guidance |
+| Choose a specialist resource for a customer or employee barrier | [Champions Resource Map](./Champions_Resource_Map.md) | The owning source linked for that decision |
 | Retrieve material from the packaged reference | RAG Reference | Source Coverage and the current source files |
 
 ### Produce reviewable work
@@ -88,9 +90,7 @@ Keep network activity, organisational capability, technical findings and human o
 
 ### Check the selected-source reference
 
-The packaged [RAG reference](Accessibility-Champions-RAG-and-Prompts/RAG_Reference.md) was refreshed on **20 November 2026** from the selected current guidance, agent governance and MIT licence. It now includes CAN peer-networking guidance and the programme operating map. [Source coverage](Accessibility-Champions-RAG-and-Prompts/Source_Coverage.md) records the exact source revision and hashes.
-
-Original IDs S001–S004 remain stable; CAN guidance and the programme map are S005–S006. This is a six-source knowledge edition, not a copy of every tracked file. It links to canonical source paths and does not claim a separate source-copy folder. Previous editions and their original notices remain in Git history; they are not presented as the current retrieval edition.
+The [RAG reference](Accessibility-Champions-RAG-and-Prompts/RAG_Reference.md) contains the selected guidance, agent governance and MIT licence at the revision listed in [Source coverage](Accessibility-Champions-RAG-and-Prompts/Source_Coverage.md). IDs S001–S006 continue to identify their original sources. The Champions Resource Map is S007 and links to the Double-FW resources that own the specialist guidance.
 
 ## Contributing improvements
 

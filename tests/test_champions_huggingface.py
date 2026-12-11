@@ -97,7 +97,9 @@ class ChampionsSyncTests(unittest.TestCase):
         self.assertNotIn('CC-BY-4.0', (self.out/'LICENSE_NOTICES.md').read_text())
         provenance=json.loads((self.out/'provenance.json').read_text())
         self.assertTrue(provenance['rag_reference_validated'])
-        self.assertEqual(provenance['rag_snapshot_metadata']['source_file_count'],6)
+        self.assertEqual(provenance['rag_snapshot_metadata']['source_file_count'], 7)
+        self.assertIn('## S007 — Champions_Resource_Map.md', rag['text'])
+        self.assertTrue(any(row['source_path'] == 'Champions_Resource_Map.md' for row in self.rows('knowledge_chunks.jsonl')))
         self.assertFalse(provenance['operational_approval_claimed'])
         self.assertFalse(provenance['external_sources_fetched'])
 

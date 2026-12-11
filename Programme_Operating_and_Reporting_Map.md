@@ -7,6 +7,8 @@ This is an editorial routing guide, not an adopted operating model. Use the four
 - [AI Accessibility Maturity Model](https://github.com/Double-FW/AI-Accessibility-Maturity-Model)
 - [Accessibility Champions](https://github.com/Double-FW/Accessibility-Champions)
 
+Use the [Champions Resource Map](Champions_Resource_Map.md) to take the next step on a specific customer or employee barrier. It links shared programme decisions to specialist guidance and evidence.
+
 
 ## Which resource supports which decision?
 

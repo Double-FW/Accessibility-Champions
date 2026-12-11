@@ -290,7 +290,7 @@ Selection approach:
 
 ## 8. Training and development framework
 
-Training should be structured, role-based, and ongoing.
+Training should be structured, role-based, and ongoing. Use the [Champions Resource Map](Champions_Resource_Map.md) to build practice around a customer or employee barrier. Choose a relevant resource, an accountable owner and an outcome that the team can check.
 
 ### Foundational training
 

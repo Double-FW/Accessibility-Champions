@@ -48,6 +48,7 @@ The primary materials are:
 - [Programme-Examples/Intuit-Accessibility-Champions/README.md](./Programme-Examples/Intuit-Accessibility-Champions/README.md): an attributed summary of Intuit’s described programme as an adaptable example, with evidence limits made explicit.
 - [Programme-Examples/Intuit-Accessibility-Champions/Programme-Design-Runbook-Template.md](./Programme-Examples/Intuit-Accessibility-Champions/Programme-Design-Runbook-Template.md): a question-led template for designing a locally appropriate champions programme.
 - [Programme_Operating_and_Reporting_Map.md](./Programme_Operating_and_Reporting_Map.md): an operational map showing how the repository's guidance relates to broader programme design, reporting, capability assessment, and decision-making.
+- [Champions Resource Map](./Champions_Resource_Map.md): routes customer and employee barriers to the relevant Double-FW guidance, decision owner and expected evidence.
 - [AGENTS.md](./AGENTS.md): this governance file for AI and automated tool use.
 - [LICENSE](./LICENSE): the repository's licensing terms.
 
@@ -61,6 +62,7 @@ Agents MUST preserve the distinction between these documents and avoid treating 
 - the network guidance document sets the core implementation, governance, and role model;
 - the CAN document adds external peer-learning and community context;
 - the programme map explains how the repository connects to broader programme and reporting work;
+- the Champions Resource Map helps select specialist sources by task. Retrieve the relevant passages, identify the accountable owner and keep customer and employee evidence in context. Route questions of regulatory applicability to the authorised owner;
 - the RAG/prompts materials are supportive, operational examples and prompts—not a runtime system, legal authority, or evaluation framework.
 
 ## License and legal framing
