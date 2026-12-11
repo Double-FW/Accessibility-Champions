@@ -1,17 +1,18 @@
 # Source coverage for Accessibility Champions
 
-Source revision: `d1cf60029c53c74a6293020b5b6c8ea501f2742f`. Prepared 2026-11-20.
+Source revision: `510feb8158be47a445b7d7b39c89c9c51f50fa49`. Prepared 2026-12-11.
 
-This register covers 6 selected knowledge/governance/rights files, not every tracked file. Canonical source bodies are complete in the RAG reference with the disclosed navigation transformation. SHA-256 and Git blob hashes below identify the original UTF-8 bytes before transformation. Hash agreement establishes source correspondence, not truth, currency, approval or effectiveness. External linked contents, Git history and the derived pack itself are outside this source set.
+This register covers 7 selected knowledge/governance/rights files, not every tracked file. Canonical source bodies are complete in the RAG reference with the disclosed navigation transformation. SHA-256 and Git blob hashes below identify the original UTF-8 bytes before transformation. Hash agreement establishes source correspondence, not truth, currency, approval or effectiveness. External linked contents, Git history and the derived pack itself are outside this source set.
 
 | Source ID | Canonical source at pinned revision | Bytes | Git blob SHA | SHA-256 |
 | --- | --- | ---: | --- | --- |
-| S001 | [Accessibility-Champions-Network-Guidance.md](https://github.com/Double-FW/Accessibility-Champions/blob/d1cf60029c53c74a6293020b5b6c8ea501f2742f/Accessibility-Champions-Network-Guidance.md) | 19151 | `7e911646134efd70ccca18cc888e818ff2b8f700` | `1ad9600a7aa0995ac39ab7564ce6619eb8d7d969411cf23ce5044e24f51d8e8a` |
-| S002 | [README.md](https://github.com/Double-FW/Accessibility-Champions/blob/d1cf60029c53c74a6293020b5b6c8ea501f2742f/README.md) | 10188 | `ca6fdbe74ae6bde4e522d723fceafb4172f03ccc` | `0a918eb1f19310245728f158865aaa428860613a418085ab0ff3ecdf4cbc029f` |
-| S003 | [AGENTS.md](https://github.com/Double-FW/Accessibility-Champions/blob/d1cf60029c53c74a6293020b5b6c8ea501f2742f/AGENTS.md) | 14579 | `eafcea2dea85a8f742d8234a42e1f97489d4a454` | `aec416f606eb18ffe309812cb738452568068d0a92715b0c243bbc76efa20ee9` |
-| S004 | [LICENSE](https://github.com/Double-FW/Accessibility-Champions/blob/d1cf60029c53c74a6293020b5b6c8ea501f2742f/LICENSE) | 1066 | `14a8ed43d478e8bf5a3c0af35d2e89554f7667c5` | `3cbaae77c6486b1d262cf7ff79cbcb4be21205fdcf09bea8e9375ae94973619e` |
-| S005 | [CAN_Connecting_Accessibility_Champions_Networks.md](https://github.com/Double-FW/Accessibility-Champions/blob/d1cf60029c53c74a6293020b5b6c8ea501f2742f/CAN_Connecting_Accessibility_Champions_Networks.md) | 14174 | `50f6481a206fb1d02305548823b18014207d17f1` | `8e1a6670458dbd1d147b4d8095444d326fa2df7d08c00486bde295753a064347` |
-| S006 | [Programme_Operating_and_Reporting_Map.md](https://github.com/Double-FW/Accessibility-Champions/blob/d1cf60029c53c74a6293020b5b6c8ea501f2742f/Programme_Operating_and_Reporting_Map.md) | 7961 | `0ad4d680c6d6a6d07ad2470f7cbbaa6e183b64fb` | `d6356d851901f0057c3f698d587b103f178377b299e29b76984150a18b334d8e` |
+| S001 | [Accessibility-Champions-Network-Guidance.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Accessibility-Champions-Network-Guidance.md) | 19357 | `3810f86633e93b520705ae0adb20007e3e3dfda7` | `38f8a3765f74740ff05123dd993185aff3517387379544d8e9c590f1807d91a1` |
+| S002 | [README.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/README.md) | 12413 | `549971622e284b40e8d5cc4fd1345e7c1b6bfab9` | `1a475928959d32582d7d4da528e5610f37ad33cb5cd4881b54bd736218bd85ab` |
+| S003 | [AGENTS.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/AGENTS.md) | 15217 | `1322abf61aff15e65801bd28872a92c3c72d0a2b` | `02f1715f807e6bf142a28a4d3f76afca8a1e5f28a3aba3144068a20df0f97afc` |
+| S004 | [LICENSE](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/LICENSE) | 1066 | `14a8ed43d478e8bf5a3c0af35d2e89554f7667c5` | `3cbaae77c6486b1d262cf7ff79cbcb4be21205fdcf09bea8e9375ae94973619e` |
+| S005 | [CAN_Connecting_Accessibility_Champions_Networks.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/CAN_Connecting_Accessibility_Champions_Networks.md) | 14186 | `3788cdbb5cb6d9ec1762b0cac0c9c05923667b39` | `e337da98dd5966cd13e686a95fc8fd1f8aefd2f36dbfd639298addb85dd90417` |
+| S006 | [Programme_Operating_and_Reporting_Map.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Programme_Operating_and_Reporting_Map.md) | 8305 | `7a09b1fff558afcb5f0a158b0d89b3b3b665c2d2` | `0f9c378d4d4a1d26e577370bba1daceca2faf6fed1d4b30d2535205cd59e36eb` |
+| S007 | [Champions_Resource_Map.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Champions_Resource_Map.md) | 17117 | `3da4813de4567a6751a3927766f0fc6fb187799a` | `a17b6e99f800a2b85dead461063c3c2da20ec9c717eccf7111d2bf1ec2896ea5` |
 
 ## Original heading lookup
 
@@ -71,8 +72,12 @@ Headings keep their original source scope; repeated headings do not imply indepe
 - **S002** · Check the selected-source reference
 - **S002** · Contributing improvements
 - **S002** · Licence
+- **S002** · About the author
+- **S002** · About the other important people without whom this repo would not exist
+- **S002** · About Double FW Ltd
 - **S003** · Accessibility Champions Network Agent Governance
 - **S003** · Purpose
+- **S003** · Repository summary
 - **S003** · Intended role of this file
 - **S003** · Repository document map
 - **S003** · License and legal framing
@@ -105,3 +110,15 @@ Headings keep their original source scope; repeated headings do not imply indepe
 - **S006** · A practical programme management loop
 - **S006** · Programme record for accountable review
 - **S006** · Reporting that supports action
+- **S007** · Growing a champions network for customer and employee experience
+- **S007** · Contents
+- **S007** · Start with an experience
+- **S007** · Grow the network through everyday work
+- **S007** · Organisational policy, commitments, brand values and principles
+- **S007** · Regulatory frameworks
+- **S007** · Inclusive employment practices
+- **S007** · Accessibility practitioner development
+- **S007** · Apply the resources to two example journeys
+- **S007** · Customer example — recover after a failed checkout
+- **S007** · Employee example — take part in a hybrid onboarding event
+- **S007** · Review progress and share learning
