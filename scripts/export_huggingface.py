@@ -116,7 +116,7 @@ def build(root, output):
                 'selected_source_coverage' if path.endswith('Source_Coverage.md') else
                 'support_pack_orientation' if path == 'Accessibility-Champions-RAG-and-Prompts/README.md' else
                 'advisory_agent_governance' if path == 'AGENTS.md' else
-                'editorial_programme_routing_not_adopted_operating_model' if path == 'Programme_Operating_and_Reporting_Map.md' else
+                'editorial_programme_routing_not_adopted_operating_model' if path in ('Programme_Operating_and_Reporting_Map.md', 'Champions_Resource_Map.md') else
                 'peer_networking_guidance' if path.startswith('CAN_') else
                 'orientation' if path == 'README.md' else 'network_programme_guidance')
         docs.append(row(path, 'document', path, text, 0, len(text), [], kind))
@@ -196,7 +196,7 @@ configs:
 
 Guidance for establishing, resourcing and supporting accessibility champions networks,
 peer learning through CAN, programme reporting and human-reviewed AI assistance.
-The corpus includes nine Markdown files: current guidance plus a refreshed selected-source RAG/prompts
+The corpus includes {len(docs)} Markdown files: current guidance plus a refreshed selected-source RAG/prompts
 pack. It does not contain actual participant records, an operational network,
 implemented agent controls, a conformance assessment or measured programme outcomes.
 
@@ -207,15 +207,15 @@ Source: https://github.com/{SOURCE}
 Current checkout: `{sha}` ({date}). Export format: {cfg['dataset_version']}.
 The RAG reference covers {snapshot['source_file_count']} selected sources at revision
 `{snapshot['source_commit']}`, prepared {snapshot['prepared']}. Original source IDs
-S001-S004 remain stable; CAN peer-networking guidance and the programme map are now
-included as S005-S006. The reference excludes derived pack files, publishing code,
+S001-S006 remain stable. The Champions Resource Map is included as S007.
+The reference excludes derived pack files, publishing code,
 configuration and tests; it is not an archive of the entire repository. Its source
 hashes, complete compiled bodies and coverage are checked before export. Source dates
 and draft status remain distinct from preparation and publication dates.
 
 ## Dataset views and duplication
 
-- `knowledge_chunks` (default): {len(chunks)} exact sections from eight Markdown files.
+- `knowledge_chunks` (default): {len(chunks)} exact sections from {len({row['source_path'] for row in chunks})} Markdown files.
 - `documents`: {len(docs)} complete Markdown files, including the refreshed RAG reference.
 
 The compiled RAG reference is document-only: it repeats original source bodies

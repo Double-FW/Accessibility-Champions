@@ -22,6 +22,7 @@ AUDIO = [
 CHAMPIONS = [
     'Accessibility-Champions-Network-Guidance.md', 'README.md', 'AGENTS.md', 'LICENSE',
     'CAN_Connecting_Accessibility_Champions_Networks.md', 'Programme_Operating_and_Reporting_Map.md',
+    'Champions_Resource_Map.md',
 ]
 
 def settings(repository):
