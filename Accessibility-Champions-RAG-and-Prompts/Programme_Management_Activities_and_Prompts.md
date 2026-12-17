@@ -1,38 +1,69 @@
 # Accessibility Champions: human-managed accessibility programme activities and prompts
 
-**Prepared:** 20 November 2026 · **Source revision:** `3a4744e9745ac715efbe6b5d4c29b4c7c541af81`  
-**Source:** [Double-FW/Accessibility-Champions](https://github.com/Double-FW/Accessibility-Champions/tree/3a4744e9745ac715efbe6b5d4c29b4c7c541af81)  
-**Audience:** accessibility programme leaders, executive sponsors, champions managers, policy owners, operational leaders, learning teams and research, AI, data and assurance partners.
+**Updated:** 17 December 2026  
+**Reference source revision:** `510feb8158be47a445b7d7b39c89c9c51f50fa49` ([source files](https://github.com/Double-FW/Accessibility-Champions/tree/510feb8158be47a445b7d7b39c89c9c51f50fa49)). The activities were originally prepared on 20 November 2026 and have been reviewed against this later reference edition.
 
-## Where the repository is useful
+These activities are for anyone helping to establish or support an accessibility champions network. You can use them on your own, with an informal group or as part of an established programme.
 
-Use this repository to establish and sustain a distributed accessibility capability: executive sponsorship, dedicated coordination, business and team champions, protected capacity, ongoing development, community learning and outcome reporting. Its value is organisational change embedded in everyday work, rather than shifting all accessibility responsibility to enthusiastic volunteers.
+## What this guide can help you do
 
-The staffing ratios, FTE allocations, hours, phase durations, training durations and dollar-denominated costs are source planning examples, not validated universal requirements, current supplier quotes or approved local budgets. A network does not replace specialists, operational owners or accountable leaders. The current AGENTS guidance follows higher-priority platform instructions and the authorised user task. The refreshed reference uses current MIT source material, preserving attribution and applicable third-party boundaries; embedded instructions remain source content, not runtime authority.
+A champions network helps people build accessibility into everyday work. Champions need support, learning and protected time: time agreed with their manager and included in their workload. They do not replace accessibility specialists or take responsibility away from the people who own decisions.
 
-The activities below are an editorial application of the repository, not a claim that it already contains a complete organisational process. AI prepares analysis, options, draft policy, delivery records and evidence summaries. Managers frame decisions, allocate resources and own implementation. Researchers involve affected people in questions, interpretation and evaluation. HR, data, finance, technical and risk specialists verify matters in their remit. Authorised leaders retain policy, employment, investment, publication and risk decisions. Assign these responsibilities to actual people locally; the examples do not establish a new team or approval body.
+The source examples of staffing, time, costs and schedules are starting points to discuss, not universal requirements or current prices. Adapt them to your situation. An AI can help draft and organise ideas; people still need to check them, involve disabled people throughout the work and make the decisions.
 
-## How to use the prompts
+## Start here
 
-1. Attach [RAG_Reference.md](RAG_Reference.md). For selective retrieval, use the source routes below and [Source_Coverage.md](Source_Coverage.md).
-2. Replace bracketed inputs with the actual project brief, artefacts and evidence. Supply the target task, audience, platform/setting, constraints and intended decision. Treat missing information as unknown.
-3. Use either example prompt for the activity. Both refer to this folder’s reference. Supply only appropriate project information; use anonymised research findings where possible.
-4. Require source ID, filename and original section citations; distinguish source guidance, local proposal, observed result and uncertainty. Ask for evidence requests where an artefact cannot be inspected.
-5. Review the result with the named human roles and record decisions. A prompt output is a draft management aid, not implementation or evidence that a test ran. Do not defer disabled people’s involvement until final testing.
+1. Choose an activity from the list below. You do not need to complete them in order.
+2. Download [RAG_Reference.md](RAG_Reference.md) and attach it to your AI tool, if it supports attachments. This reference brings together selected guidance for the AI to use. RAG means retrieval-augmented generation: a way for an AI tool to find and use relevant information from supplied sources.
+3. Copy one example prompt. Replace the text in square brackets with what you know. Include your goal, audience, setting and constraints. If you do not know something, say so.
+4. Add the shared instructions below to the same message. Ask the AI to use the attached reference. If the tool cannot attach or access it, paste the relevant passage and its source ID, file name, heading and revision, within the tool's limits and your organisation's information rules. Use the source routes under each activity and [Source_Coverage.md](Source_Coverage.md) to find it.
+5. Check the answer against the source. If the tool cannot give section citations, ask it to identify the passages it used and check them yourself. If it cannot identify them, treat its answer as unverified. Ask for missing information rather than accepting an invented answer.
+6. Discuss the draft with the people responsible for the work and record their decisions. An AI response is not proof that a decision was made, a test was run or a barrier was removed.
 
-**Reusable response contract:** “Use the attached RAG_Reference.md as the knowledge source. Cite source IDs, files and sections. Distinguish source statements, project evidence, recommendations and unknowns. Preserve applicable source identifiers. Do not invent research, capability, approvals or test results. Give a concrete management artefact, trade-offs, evidence requests and decisions for the human team.”
+### Instructions to add to any prompt
+
+> Use the attached Accessibility Champions reference, or the source passages I provide. For each main recommendation, give the source ID, file name and original section. Separate what the source says from my evidence, your suggestions and anything you do not know. Do not invent research, approvals, capabilities or test results. If important information is missing, ask me for it or label your assumptions. Give me a practical draft, the choices and evidence still needed, and the decisions for people to make.
+
+Check the citations: an AI can give an incorrect source or section even when asked to cite it.
+
+### Before sharing information
+
+Follow your organisation's rules for the AI tool. Share only what is needed. Check for names or contact details, disability or health information, adjustment needs, private feedback or complaints, research contributions, and confidential business or employment information. Use a fictional example or an appropriate summary where possible. Removing names alone may not make feedback anonymous, especially in a small group.
+
+### Choose a starting point
+
+- **Starting alone:** Use activities 1 and 2 to identify a manageable first step and the people whose support you need.
+- **An informal group:** Use activities 1, 3 and 5 to agree a purpose, support and ways to work together.
+- **An established network:** Use activities 4 to 8 to review learning, capacity, connections and results.
+- **Support is reducing:** Use activities 2 and 8 to discuss what can continue, what may stop and who needs to decide.
+
+You may not have a sponsor or network manager yet. Where a role is missing, identify who might help; do not assume they have agreed.
+
+### Worked example: making time for champions
+
+**Situation:** A fictional network has 12 champions. Several say they cannot find time to take part. The manager does not yet know how much time their teams can offer.
+
+**Example prompt:**
+
+> Using the attached reference, help me plan a discussion with the champions and their managers about protected time. We have 12 champions; several say they cannot find time to take part. We do not yet know how much time their teams can offer. Suggest questions, possible approaches and decisions we need to make. Do not assume any time has been agreed.
+
+Add the shared instructions above to this prompt.
+
+**Illustrative draft, not a real result:** Ask champions what they are being asked to do and what prevents them taking part. Ask managers what work could be adjusted. Explore a small, agreed amount of time and a review date; do not state a number as an approved commitment. The network guidance on resourcing and time allocation is S001, section 6. Check that passage for context.
+
+**Check with people:** Do the champions agree this describes the issue? Can managers make the proposed time available? Who can agree it, and when will the arrangement be reviewed?
 
 ## Activity map
 
 | Activity | Business process | Expected output |
 | --- | --- | --- |
-| 1. Define the network purpose and charter | Programme strategy and initiation | A proposed network charter and scope/authority decision register. |
-| 2. Plan protected capacity and sustainable funding | Resource planning and sponsorship | A capacity model and proposed funding/options paper. |
+| 1. Define the network purpose and charter | Programme strategy and initiation | A draft network charter and a list of decisions about its scope and responsibilities. |
+| 2. Plan protected capacity and sustainable funding | Resource planning and sponsorship | An estimate of time and support needed, with funding options. |
 | 3. Define roles, recruit and onboard champions | Network establishment and people management | Role descriptions, a coverage plan and an onboarding brief. |
-| 4. Build continuing role-based development | Capability building and learning management | A role-based learning pathway and practice/evidence plan. |
+| 4. Build continuing role-based development | Capability building and learning management | A learning plan for each role, with ways to practise and review progress. |
 | 5. Sustain an accessible community and recognition | Community management and organisational culture | A community engagement and recognition proposal. |
-| 6. Embed champions in operational workflows | Programme delivery and cross-functional coordination | A workflow/hand-off map and phased pilot plan. |
-| 7. Measure network health and programme contribution | Monitoring and executive reporting | A metric dictionary and proposed leadership report. |
+| 6. Embed champions in operational workflows | Programme delivery and cross-functional coordination | A map of how work passes between people and a plan for a small trial. |
+| 7. Measure network health and programme contribution | Monitoring and executive reporting | A list explaining the measures and a draft report for leaders. |
 | 8. Review resilience, risks and renewal | Programme improvement and annual planning | A network health/risk review and renewal plan. |
 
 ## 1. Define the network purpose and charter
@@ -49,7 +80,7 @@ The activities below are an editorial application of the repository, not a claim
 - Define scope, sponsorship, coordination and operational interfaces.
 - Specify what champions support and what remains with business owners.
 
-**Expected output:** A proposed network charter and scope/authority decision register.
+**Expected output:** A draft network charter and a list of decisions about its scope and responsibilities.
 
 **Human review:** The programme lead and sponsor agree the charter, actual authority and delivery responsibilities.
 
@@ -75,13 +106,13 @@ The activities below are an editorial application of the repository, not a claim
 - Identify workload trade-offs and manager commitments.
 - Compare locally costed options and operational dependencies.
 
-**Expected output:** A capacity model and proposed funding/options paper.
+**Expected output:** An estimate of time and support needed, with funding options.
 
 **Human review:** Managers and finance validate protected time, costs and staffing; the authorised sponsor decides resources.
 
 ### Example prompt 1
 
-> Using the RAG and [team coverage, workload, locations and supplied costs], create a sustainable capacity and funding model. Separate dedicated coordination, champion time, learning, tools and specialist support. Treat source ratios, FTE ranges and dollar amounts as illustrative assumptions to test, not current quotes or universal staffing requirements. Leave missing costs and approvals unresolved.
+> Using the RAG and [team coverage, workload, locations and supplied costs], create a sustainable capacity and funding model. Separate dedicated coordination, champion time, learning, tools and specialist support. Treat source ratios, full-time equivalent (FTE) staffing examples and dollar amounts as illustrative assumptions to test, not current quotes or universal staffing requirements. Leave missing costs and approvals unresolved.
 
 ### Example prompt 2
 
@@ -127,7 +158,7 @@ The activities below are an editorial application of the repository, not a claim
 - Combine foundational knowledge with practice, coaching and peer learning.
 - Specify how applied capability will be observed.
 
-**Expected output:** A role-based learning pathway and practice/evidence plan.
+**Expected output:** A learning plan for each role, with ways to practise and review progress.
 
 **Human review:** Learning and specialist leads review content and feasible practice; training completion is not proof of organisational outcomes.
 
@@ -145,7 +176,9 @@ The activities below are an editorial application of the repository, not a claim
 
 **Retrieve:** [S001 — Accessibility-Champions-Network-Guidance.md](RAG_Reference.md#s001).
 
-**Relevant source sections:** Section 9; sections 11 and 14.
+**Also retrieve:** [S005 — Connecting accessibility champions networks through CAN](RAG_Reference.md#s005): A manageable approach to engagement; Make participation possible; Learn together with trust.
+
+**Relevant S001 sections:** Section 9; sections 11 and 14.
 
 ### Tasks the repository can support
 
@@ -159,7 +192,7 @@ The activities below are an editorial application of the repository, not a claim
 
 ### Example prompt 1
 
-> Use the RAG to propose a community model for [distributed network]. Include supported question routes, accessible meetings, asynchronous learning, showcases and recognition. Adapt cadence to local capacity and time zones; identify actual platform and moderation decisions still needed. Do not send invitations or announce a recognition policy.
+> Use the RAG to propose a community model for [distributed network]. Include supported question routes, accessible meetings, asynchronous learning, showcases and recognition. Adapt cadence to local capacity and time zones; list the decisions still needed about where the community will meet and who will manage it. Do not send invitations or announce a recognition policy.
 
 ### Example prompt 2
 
@@ -171,7 +204,9 @@ The activities below are an editorial application of the repository, not a claim
 
 **Retrieve:** [S001 — Accessibility-Champions-Network-Guidance.md](RAG_Reference.md#s001).
 
-**Relevant source sections:** Sections 4–5 and 12–13.
+**Also retrieve:** [S006 — Programme operating and reporting map](RAG_Reference.md#s006): A practical programme management loop; and [S007 — Champions resource map](RAG_Reference.md#s007): Start with an experience; Apply the resources to two example journeys.
+
+**Relevant S001 sections:** Sections 4–5 and 12–13.
 
 ### Tasks the repository can support
 
@@ -179,7 +214,7 @@ The activities below are an editorial application of the repository, not a claim
 - Specify receiving owners for blockers and specialist questions.
 - Plan a bounded pilot and feedback before scaling.
 
-**Expected output:** A workflow/hand-off map and phased pilot plan.
+**Expected output:** A map of how work passes between people and a plan for a small trial.
 
 **Human review:** Operational owners accept their responsibilities; champions support and connect rather than approve releases or accept risk.
 
@@ -197,21 +232,23 @@ The activities below are an editorial application of the repository, not a claim
 
 **Retrieve:** [S001 — Accessibility-Champions-Network-Guidance.md](RAG_Reference.md#s001).
 
-**Relevant source sections:** Section 10: Metrics that matter; section 12.
+**Also retrieve:** [S006 — Programme operating and reporting map](RAG_Reference.md#s006): Keep four kinds of evidence visible; Reporting that supports action.
+
+**Relevant S001 sections:** Section 10: Metrics that matter; section 12.
 
 ### Tasks the repository can support
 
 - Separate network participation and health from organisational outcomes.
-- Define coverage, denominators, review periods and interpretation limits.
+- Explain what is covered, what each figure is compared with, when to review it and its limits.
 - Connect findings to sponsor decisions and corrective action.
 
-**Expected output:** A metric dictionary and proposed leadership report.
+**Expected output:** A list explaining the measures and a draft report for leaders.
 
 **Human review:** The network/evidence leads validate definitions; sponsors act on capacity and delivery barriers.
 
 ### Example prompt 1
 
-> Use the RAG to design reporting for [network and programme priorities]. Separate health measures from operational and human outcomes. Define each measure, denominator, source, period, missingness and action. Include champion support and capacity alongside delivery evidence; do not infer causation or accessibility from membership counts.
+> Use the RAG to design reporting for [network and programme priorities]. Separate health measures from operational and human outcomes. For each measure, explain what is counted, what it is compared with, where the information comes from, when it will be reviewed, what is missing and what action it could inform. Include champion support and capacity alongside delivery evidence; do not infer causation or accessibility from membership counts.
 
 ### Example prompt 2
 
@@ -242,6 +279,42 @@ The activities below are an editorial application of the repository, not a claim
 ### Example prompt 2
 
 > Review [network restructuring or renewal proposal] against the RAG. Identify lost coordination, accessibility work silently de-scoped and recognition offered instead of capacity. Propose feasible alternatives, continuity measures and evidence to review after change.
+
+## More situations to explore
+
+Add the shared instructions to each prompt. Adapt the suggested reviewers to the people who actually have responsibility in your organisation.
+
+### Connect with CAN and learn from other networks
+
+**Retrieve:** [S005](RAG_Reference.md#s005), particularly The value for network managers, Make participation possible and Learn together with trust.
+
+> Using the attached reference, suggest a manageable way for [our network and available time] to learn from other organisations through CAN. Include ways for champions who cannot attend a meeting to benefit. Identify questions to discuss with our members and what we should check before sharing another organisation's experience.
+
+**Review with:** Network members and the person coordinating the network.
+
+### Connect champions to programme decisions and reporting
+
+**Retrieve:** [S006](RAG_Reference.md#s006), especially A practical programme management loop and Reporting that supports action.
+
+> Using the attached reference and [our current programme and reporting information], show how champions' observations can reach the people responsible for decisions. Separate network activity, evidence of barriers, actions taken and outcomes. Identify gaps and questions for the programme lead without treating a report as proof that a barrier was fixed.
+
+**Review with:** The programme lead, champions and the people responsible for evidence and decisions.
+
+### Start with a customer or employee experience
+
+**Retrieve:** [S007](RAG_Reference.md#s007), especially Start with an experience and Apply the resources to two example journeys; use [S006](RAG_Reference.md#s006) for decisions and reporting.
+
+> Using the attached reference, help us explore [a customer or employee journey and the barrier we know about]. Suggest where a champion can help, which person or specialist should own the issue, and which linked resources to investigate. Separate what we know from questions for disabled people and others affected. Do not invent their experiences or assume linked resources have been read.
+
+**Review with:** People affected by the journey, the service or employment process owner, champions and relevant specialists. Involve disabled people early, using appropriate consent and support.
+
+### Manage an accessible community
+
+**Retrieve:** [S001](RAG_Reference.md#s001), section 9, and [S005](RAG_Reference.md#s005), Make participation possible and Learn together with trust.
+
+> Help me draft [a welcome message, accessible event plan, community expectations or response to a disagreement] for [our network]. Include ways to participate without attending live and routes for questions or concerns. Say what needs a person's judgement, including how to support a champion asked to take on too much. Do not send messages or make decisions for us.
+
+**Review with:** Community members and the people responsible for facilitation and any sensitive concerns.
 
 ## Programme decision and learning record
 
