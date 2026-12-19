@@ -48,6 +48,10 @@ source_manifest:
 
 # Accessibility Champions RAG reference
 
+## Current design reference — 19 December 2026
+
+For present-day design coaching, review [Design Thinking: design practice](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/design-practice/from-intent-to-design.md). Design Thinking is draft for review, not production approved. The historical source bodies, original references and pinned source hashes below are unchanged; use this note for current routing rather than treating old links as current guidance. This change does not establish compliance or observed outcomes.
+
 This reading and retrieval edition contains the complete bodies of 7 selected knowledge, governance and rights sources at the pinned revision. It excludes derived resource-pack files, publishing code, workflow/configuration files and tests. It is not an archive of every tracked repository file. Canonical sources remain at their linked owning paths; no separate source-copy folder is claimed.
 
 ## Authority and rights
