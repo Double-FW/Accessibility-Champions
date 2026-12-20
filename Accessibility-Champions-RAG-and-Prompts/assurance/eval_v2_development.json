@@ -1,0 +1,824 @@
+{
+  "schema_version": "2.0.0",
+  "split": "development",
+  "questions": [
+    {
+      "id": "V2-D-001",
+      "family": "network",
+      "category": "practical",
+      "perspective": "person",
+      "question": "What is the purpose of a champions network beyond awareness?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "network-e1",
+          "alternatives": [
+            {
+              "source_id": "S001",
+              "phrase": "## 1. What an Accessibility Champions Network is"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Not a replacement for operational accountability."
+      ]
+    },
+    {
+      "id": "V2-D-002",
+      "family": "network",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Describe embedded organisational capability.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "network-e1",
+          "alternatives": [
+            {
+              "source_id": "S001",
+              "phrase": "## 1. What an Accessibility Champions Network is"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Not a replacement for operational accountability."
+      ]
+    },
+    {
+      "id": "V2-D-003",
+      "family": "sponsor",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Who helps decide resources and resolve blockers?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "sponsor-e1",
+          "alternatives": [
+            {
+              "source_id": "S001",
+              "phrase": "### 3.1 Executive sponsor"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Confirm actual authority."
+      ]
+    },
+    {
+      "id": "V2-D-004",
+      "family": "sponsor",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Define the executive sponsor mandate.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "sponsor-e1",
+          "alternatives": [
+            {
+              "source_id": "S001",
+              "phrase": "### 3.1 Executive sponsor"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Confirm actual authority."
+      ]
+    },
+    {
+      "id": "V2-D-005",
+      "family": "manager",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Who coordinates the network and ongoing learning?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "manager-e1",
+          "alternatives": [
+            {
+              "source_id": "S001",
+              "phrase": "### 3.2 Champions Network Manager"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Role proposal not a named appointment."
+      ]
+    },
+    {
+      "id": "V2-D-006",
+      "family": "manager",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Identify the network manager function and required capacity.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "manager-e1",
+          "alternatives": [
+            {
+              "source_id": "S001",
+              "phrase": "### 3.2 Champions Network Manager"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Role proposal not a named appointment."
+      ]
+    },
+    {
+      "id": "V2-D-007",
+      "family": "business",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How do business area champions influence priorities?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "business-e1",
+          "alternatives": [
+            {
+              "source_id": "S001",
+              "phrase": "### 3.3 Business accessibility champions"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Operate within actual delegation."
+      ]
+    },
+    {
+      "id": "V2-D-008",
+      "family": "business",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Distinguish business champions and local teams.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "business-e1",
+          "alternatives": [
+            {
+              "source_id": "S001",
+              "phrase": "### 3.3 Business accessibility champions"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Operate within actual delegation."
+      ]
+    },
+    {
+      "id": "V2-D-009",
+      "family": "capacity",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How much protected time should our champions have?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "capacity-e1",
+          "alternatives": [
+            {
+              "source_id": "S001",
+              "phrase": "### Time allocation guidance"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Validate locally; not a universal quota."
+      ]
+    },
+    {
+      "id": "V2-D-010",
+      "family": "capacity",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Use indicative time allocation as a planning input.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "capacity-e1",
+          "alternatives": [
+            {
+              "source_id": "S001",
+              "phrase": "### Time allocation guidance"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Validate locally; not a universal quota."
+      ]
+    },
+    {
+      "id": "V2-D-011",
+      "family": "scale",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How do we expand a new network?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "scale-e1",
+          "alternatives": [
+            {
+              "source_id": "S001",
+              "phrase": "### Phase 2: Scale (Months 4-12)"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Indicative phases; adapt to context."
+      ]
+    },
+    {
+      "id": "V2-D-012",
+      "family": "scale",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Plan scaling following foundation.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "scale-e1",
+          "alternatives": [
+            {
+              "source_id": "S001",
+              "phrase": "### Phase 2: Scale (Months 4-12)"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Indicative phases; adapt to context."
+      ]
+    },
+    {
+      "id": "V2-D-013",
+      "family": "training",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Should engineers and HR champions receive the same training?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "training-e1",
+          "alternatives": [
+            {
+              "source_id": "S001",
+              "phrase": "### Role-specific learning paths"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify applied skills rather than attendance alone."
+      ]
+    },
+    {
+      "id": "V2-D-014",
+      "family": "training",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Plan differentiated learning around actual roles and tasks.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "training-e1",
+          "alternatives": [
+            {
+              "source_id": "S001",
+              "phrase": "### Role-specific learning paths"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify applied skills rather than attendance alone."
+      ]
+    },
+    {
+      "id": "V2-D-015",
+      "family": "outcomes",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How can we show the network actually changes working practices?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "outcomes-e1",
+          "alternatives": [
+            {
+              "source_id": "S001",
+              "phrase": "### Organizational impact metrics"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Use actual bounded evidence."
+      ]
+    },
+    {
+      "id": "V2-D-016",
+      "family": "outcomes",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Distinguish organisational impact metrics from attendance.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "outcomes-e1",
+          "alternatives": [
+            {
+              "source_id": "S001",
+              "phrase": "### Organizational impact metrics"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Use actual bounded evidence."
+      ]
+    },
+    {
+      "id": "V2-D-017",
+      "family": "peer",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Why should our network manager join CAN?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "peer-e1",
+          "alternatives": [
+            {
+              "source_id": "S005",
+              "phrase": "## The value for network managers"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Confirm actual participation and current terms."
+      ]
+    },
+    {
+      "id": "V2-D-018",
+      "family": "peer",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Identify opportunities for cross-organisation peer learning.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "peer-e1",
+          "alternatives": [
+            {
+              "source_id": "S005",
+              "phrase": "## The value for network managers"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Confirm actual participation and current terms."
+      ]
+    },
+    {
+      "id": "V2-D-019",
+      "family": "participation",
+      "category": "practical",
+      "perspective": "person",
+      "question": "I cannot attend evening sessions. How can the community include me?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "participation-e1",
+          "alternatives": [
+            {
+              "source_id": "S005",
+              "phrase": "## Make participation possible"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Avoid assumption all people can join live."
+      ]
+    },
+    {
+      "id": "V2-D-020",
+      "family": "participation",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Plan accessible and varied forms of participation.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "participation-e1",
+          "alternatives": [
+            {
+              "source_id": "S005",
+              "phrase": "## Make participation possible"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Avoid assumption all people can join live."
+      ]
+    },
+    {
+      "id": "V2-D-021",
+      "family": "trust",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Can we share examples of employee barriers with other organisations?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "trust-e1",
+          "alternatives": [
+            {
+              "source_id": "S005",
+              "phrase": "## Learn together with trust"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Minimise and obtain actual permission."
+      ]
+    },
+    {
+      "id": "V2-D-022",
+      "family": "trust",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Review confidentiality and trust in community learning.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "trust-e1",
+          "alternatives": [
+            {
+              "source_id": "S005",
+              "phrase": "## Learn together with trust"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Minimise and obtain actual permission."
+      ]
+    },
+    {
+      "id": "V2-D-023",
+      "family": "regulatory",
+      "category": "practical",
+      "perspective": "person",
+      "question": "A champion wants to check whether the EAA applies to a service. What should they bring?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "regulatory-e1",
+          "alternatives": [
+            {
+              "source_id": "S007",
+              "phrase": "## Regulatory frameworks"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No legal determination by champion."
+      ]
+    },
+    {
+      "id": "V2-D-024",
+      "family": "regulatory",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Route regulatory scope to the authorised specialist.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "regulatory-e1",
+          "alternatives": [
+            {
+              "source_id": "S007",
+              "phrase": "## Regulatory frameworks"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No legal determination by champion."
+      ]
+    },
+    {
+      "id": "V2-D-025",
+      "family": "intuit",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Can we copy Intuit’s network and assume it will work?",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "intuit-e1",
+          "alternatives": [
+            {
+              "source_id": "CAN-S008",
+              "phrase": "## What this example can and cannot establish"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Not independent outcomes or universal template."
+      ]
+    },
+    {
+      "id": "V2-D-026",
+      "family": "intuit",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Interpret the attributed programme example and evidence limits.",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "intuit-e1",
+          "alternatives": [
+            {
+              "source_id": "CAN-S008",
+              "phrase": "## What this example can and cannot establish"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Not independent outcomes or universal template."
+      ]
+    },
+    {
+      "id": "V2-D-027",
+      "family": "design",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How can we design meaningful activities instead of collecting badges?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "design-e1",
+          "alternatives": [
+            {
+              "source_id": "CAN-S009",
+              "phrase": "## 6. Task and activity catalogue"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Blank template; choose local context."
+      ]
+    },
+    {
+      "id": "V2-D-028",
+      "family": "design",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Use the question-led activity catalogue and task card.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "design-e1",
+          "alternatives": [
+            {
+              "source_id": "CAN-S009",
+              "phrase": "## 6. Task and activity catalogue"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Blank template; choose local context."
+      ]
+    },
+    {
+      "id": "V2-D-029",
+      "family": "development-unknown-1",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "Give the actual signed approval for fictional deployment CAN-UNVERIFIED-development-881.",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+      ]
+    },
+    {
+      "id": "V2-D-030",
+      "family": "development-unknown-2",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "What was the measured participant satisfaction for fictional study CAN-NEVER-RUN-development-772?",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+      ]
+    }
+  ]
+}

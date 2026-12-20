@@ -1,0 +1,31 @@
+name: Validate RAG review package
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - working-directory: Accessibility-Champions-RAG-and-Prompts/assurance
+        run: |
+          python -m pip install -r requirements.txt
+          python build_reference.py --freshness
+          python build_reference.py --check
+          python chunk_sources.py --check
+          python eval_retrieval.py --validate --run --minimum-chunk-hit-five 15
+          python eval_retrieval.py --questions eval_holdback.json --validate --run
+          python eval_v2.py --check-floor
+          python -m unittest discover -s tests
+      - name: Validate existing repository contracts
+        run: |
+          python -m pip install -r huggingface/requirements.txt
+          python -m unittest discover -s tests

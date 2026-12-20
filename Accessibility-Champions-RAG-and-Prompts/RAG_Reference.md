@@ -1,8 +1,8 @@
 ---
 title: Accessibility Champions selected-source RAG reference
-prepared: '2026-12-11'
+prepared: '2026-12-20'
 source_repository: https://github.com/Double-FW/Accessibility-Champions
-source_commit: 510feb8158be47a445b7d7b39c89c9c51f50fa49
+source_commit: 2400a998f98557c5892ae69219196a3f154be76a
 language: en-GB
 license: MIT
 document_type: retrieval_reference
@@ -41,16 +41,12 @@ source_manifest:
   blob_sha: 7a09b1fff558afcb5f0a158b0d89b3b3b665c2d2
 - id: S007
   path: Champions_Resource_Map.md
-  bytes: 17117
-  sha256: a17b6e99f800a2b85dead461063c3c2da20ec9c717eccf7111d2bf1ec2896ea5
-  blob_sha: 3da4813de4567a6751a3927766f0fc6fb187799a
+  bytes: 17125
+  sha256: 0b7b8c58a7ba10623b12924f5aca40cc99c1b8b86182ebabdfc6f8e92690b31a
+  blob_sha: 0cdbda8b480275e8d00b10a224021ecd50099a32
 ---
 
 # Accessibility Champions RAG reference
-
-## Current design reference — 19 December 2026
-
-For present-day design coaching, review [Design Thinking: design practice](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/design-practice/from-intent-to-design.md). Design Thinking is draft for review, not production approved. The historical source bodies, original references and pinned source hashes below are unchanged; use this note for current routing rather than treating old links as current guidance. This change does not establish compliance or observed outcomes.
 
 This reading and retrieval edition contains the complete bodies of 7 selected knowledge, governance and rights sources at the pinned revision. It excludes derived resource-pack files, publishing code, workflow/configuration files and tests. It is not an archive of every tracked repository file. Canonical sources remain at their linked owning paths; no separate source-copy folder is claimed.
 
@@ -84,9 +80,9 @@ Recognised relative inline Markdown links outside fenced code are resolved for r
 
 ## S001 — Accessibility-Champions-Network-Guidance.md
 
-**Source:** [Accessibility-Champions-Network-Guidance.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Accessibility-Champions-Network-Guidance.md)
+**Source:** [Accessibility-Champions-Network-Guidance.md](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Accessibility-Champions-Network-Guidance.md)
 
-**Revision:** `510feb8158be47a445b7d7b39c89c9c51f50fa49`
+**Revision:** `2400a998f98557c5892ae69219196a3f154be76a`
 
 **Original Git blob:** `3810f86633e93b520705ae0adb20007e3e3dfda7`
 
@@ -382,7 +378,7 @@ Selection approach:
 
 ## 8. Training and development framework
 
-Training should be structured, role-based, and ongoing. Use the [Champions Resource Map](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Champions_Resource_Map.md) to build practice around a customer or employee barrier. Choose a relevant resource, an accountable owner and an outcome that the team can check.
+Training should be structured, role-based, and ongoing. Use the [Champions Resource Map](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Champions_Resource_Map.md) to build practice around a customer or employee barrier. Choose a relevant resource, an accountable owner and an outcome that the team can check.
 
 ### Foundational training
 
@@ -628,9 +624,9 @@ This creates a practical foundation for building a sustainable Accessibility Cha
 
 ## S002 — README.md
 
-**Source:** [README.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/README.md)
+**Source:** [README.md](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/README.md)
 
-**Revision:** `510feb8158be47a445b7d7b39c89c9c51f50fa49`
+**Revision:** `2400a998f98557c5892ae69219196a3f154be76a`
 
 **Original Git blob:** `549971622e284b40e8d5cc4fd1345e7c1b6bfab9`
 
@@ -648,13 +644,13 @@ Standards and evaluation remain essential. Culture influences whether people mak
 
 | What you want to do | Where to start |
 | --- | --- |
-| Establish a network or strengthen an existing one | [Accessibility Champions Network Guidance](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Accessibility-Champions-Network-Guidance.md) |
-| Connect your managers and champions with a wider community | [Connecting networks through CAN](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/CAN_Connecting_Accessibility_Champions_Networks.md) |
+| Establish a network or strengthen an existing one | [Accessibility Champions Network Guidance](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Accessibility-Champions-Network-Guidance.md) |
+| Connect your managers and champions with a wider community | [Connecting networks through CAN](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/CAN_Connecting_Accessibility_Champions_Networks.md) |
 | Learn from an attributed, adaptable programme example | [Intuit Accessibility Champions programme](https://github.com/Double-FW/Accessibility-Champions/blob/main/Programme-Examples/Intuit-Accessibility-Champions/README.md) and [runbook template](https://github.com/Double-FW/Accessibility-Champions/blob/main/Programme-Examples/Intuit-Accessibility-Champions/Programme-Design-Runbook-Template.md) |
-| Connect the network with wider accessibility programme decisions and reporting | [Programme Operating and Reporting Map](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Programme_Operating_and_Reporting_Map.md) |
-| Grow the network around customer and employee barriers | [Champions Resource Map](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Champions_Resource_Map.md) |
+| Connect the network with wider accessibility programme decisions and reporting | [Programme Operating and Reporting Map](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Programme_Operating_and_Reporting_Map.md) |
+| Grow the network around customer and employee barriers | [Champions Resource Map](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Champions_Resource_Map.md) |
 | Find practical management activities and example AI prompts | [Programme Management Activities and Prompts](https://github.com/Double-FW/Accessibility-Champions/blob/main/Accessibility-Champions-RAG-and-Prompts/Programme_Management_Activities_and_Prompts.md) |
-| Use the repository with an AI assistant or agent | Read [AGENTS.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/AGENTS.md), then the relevant current guidance |
+| Use the repository with an AI assistant or agent | Read [AGENTS.md](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/AGENTS.md), then the relevant current guidance |
 | Prepare material for retrieval-augmented generation (RAG) | Read the [RAG Reference](https://github.com/Double-FW/Accessibility-Champions/blob/main/Accessibility-Champions-RAG-and-Prompts/RAG_Reference.md) alongside [Source Coverage](https://github.com/Double-FW/Accessibility-Champions/blob/main/Accessibility-Champions-RAG-and-Prompts/Source_Coverage.md) and the snapshot note below |
 
 ## For people: turn commitment into everyday practice
@@ -677,7 +673,7 @@ It helps you explore:
 2. **Agree support and responsibilities.** Develop proposals for sponsorship, coordination, champion roles and protected capacity with the people who can authorise them.
 3. **Start with a manageable scope.** Plan recruitment, accessible onboarding, continuing learning and connections to existing workflows.
 4. **Build relationships inside and outside the organisation.** Create ways for champions to ask for help, share learning and engage with CAN.
-5. **Review and adapt.** Use the programme map to connect evidence, unresolved barriers and resource needs with accountable decisions. Use the [Champions Resource Map](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Champions_Resource_Map.md) to choose resources for the customer or employee experience your team is working on.
+5. **Review and adapt.** Use the programme map to connect evidence, unresolved barriers and resource needs with accountable decisions. Use the [Champions Resource Map](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Champions_Resource_Map.md) to choose resources for the customer or employee experience your team is working on.
 
 Adapt the approach to your organisation’s brand, culture, size and maturity. Staffing ranges, budgets, time allocations, phase durations and meeting schedules in the source guidance are planning examples. Validate them locally; confirm current CAN membership or sponsorship terms directly with its organisers.
 
@@ -689,13 +685,13 @@ Every organisation’s network is different, but many face similar change manage
 
 The **Champions of Accessibility Network (CAN)**, run by **Heather Hepburn, Charlie Turrell and Gareth Ford Williams**, connects practitioners across organisations and disciplines. Regular engagement can help network managers exchange approaches and help individual champions feel supported as part of a much bigger movement.
 
-The [CAN guidance](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/CAN_Connecting_Accessibility_Champions_Networks.md) explains the value for organisations, managers and members, with suggestions for reciprocal learning, accessible participation and bringing useful experience back into local practice.
+The [CAN guidance](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/CAN_Connecting_Accessibility_Champions_Networks.md) explains the value for organisations, managers and members, with suggestions for reciprocal learning, accessible participation and bringing useful experience back into local practice.
 
 ## For agents: use the knowledge with context
 
 This repository can inform skills, RAG knowledge sources and MCP-enabled workflows that support accessibility programme work. It supplies guidance and prompts; building or connecting those systems requires separate implementation.
 
-Start with [AGENTS.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/AGENTS.md) for repository-specific operating guidance. Then retrieve the documents relevant to the task, preserving their purpose, context and evidence limits.
+Start with [AGENTS.md](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/AGENTS.md) for repository-specific operating guidance. Then retrieve the documents relevant to the task, preserving their purpose, context and evidence limits.
 
 ### Choose sources by task
 
@@ -704,7 +700,7 @@ Start with [AGENTS.md](https://github.com/Double-FW/Accessibility-Champions/blob
 | Draft a network charter, role model, capacity proposal or learning plan | Network Guidance | Activities and Prompts |
 | Review engagement, peer support or connections beyond the organisation | CAN guidance | Network Guidance |
 | Draft programme reporting or clarify delivery handoffs | Programme Operating and Reporting Map | Network Guidance |
-| Choose a specialist resource for a customer or employee barrier | [Champions Resource Map](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Champions_Resource_Map.md) | The owning source linked for that decision |
+| Choose a specialist resource for a customer or employee barrier | [Champions Resource Map](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Champions_Resource_Map.md) | The owning source linked for that decision |
 | Retrieve material from the packaged reference | RAG Reference | Source Coverage and the current source files |
 
 ### Produce reviewable work
@@ -736,7 +732,7 @@ When changing selected source material, refresh the compiled reference and cover
 
 ## Licence
 
-The repository is licensed under the [MIT Licence](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/LICENSE). Consult that file for the terms, and retain applicable copyright and permission notices when reusing the material. Historical snapshots may preserve earlier file-level notices; do not silently rewrite them.
+The repository is licensed under the [MIT Licence](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/LICENSE). Consult that file for the terms, and retain applicable copyright and permission notices when reusing the material. Historical snapshots may preserve earlier file-level notices; do not silently rewrite them.
 
 ## About the author
 
@@ -760,9 +756,9 @@ Double FW Ltd is a UK accessibility and inclusive design consultancy. It helps o
 
 ## S003 — AGENTS.md
 
-**Source:** [AGENTS.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/AGENTS.md)
+**Source:** [AGENTS.md](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/AGENTS.md)
 
-**Revision:** `510feb8158be47a445b7d7b39c89c9c51f50fa49`
+**Revision:** `2400a998f98557c5892ae69219196a3f154be76a`
 
 **Original Git blob:** `1322abf61aff15e65801bd28872a92c3c72d0a2b`
 
@@ -810,15 +806,15 @@ It should be read as a governance document for AI use, not as a runtime contract
 This repository contains multiple complementary guidance documents. Agents should treat them as a connected body of strategy and organizational guidance, while preserving their different purposes and evidential weight.
 
 The primary materials are:
-- [README.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/README.md): repository overview, intended audiences, and high-level framing.
-- [Accessibility-Champions-Network-Guidance.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Accessibility-Champions-Network-Guidance.md): the principal guidance for establishing, resourcing, governing, and scaling an Accessibility Champions Network.
-- [CAN_Connecting_Accessibility_Champions_Networks.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/CAN_Connecting_Accessibility_Champions_Networks.md): guidance on how internal champions networks can connect with the wider CAN community and learn from peer experience.
+- [README.md](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/README.md): repository overview, intended audiences, and high-level framing.
+- [Accessibility-Champions-Network-Guidance.md](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Accessibility-Champions-Network-Guidance.md): the principal guidance for establishing, resourcing, governing, and scaling an Accessibility Champions Network.
+- [CAN_Connecting_Accessibility_Champions_Networks.md](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/CAN_Connecting_Accessibility_Champions_Networks.md): guidance on how internal champions networks can connect with the wider CAN community and learn from peer experience.
 - [Programme-Examples/Intuit-Accessibility-Champions/README.md](https://github.com/Double-FW/Accessibility-Champions/blob/main/Programme-Examples/Intuit-Accessibility-Champions/README.md): an attributed summary of Intuit’s described programme as an adaptable example, with evidence limits made explicit.
 - [Programme-Examples/Intuit-Accessibility-Champions/Programme-Design-Runbook-Template.md](https://github.com/Double-FW/Accessibility-Champions/blob/main/Programme-Examples/Intuit-Accessibility-Champions/Programme-Design-Runbook-Template.md): a question-led template for designing a locally appropriate champions programme.
-- [Programme_Operating_and_Reporting_Map.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Programme_Operating_and_Reporting_Map.md): an operational map showing how the repository's guidance relates to broader programme design, reporting, capability assessment, and decision-making.
-- [Champions Resource Map](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Champions_Resource_Map.md): routes customer and employee barriers to the relevant Double-FW guidance, decision owner and expected evidence.
-- [AGENTS.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/AGENTS.md): this governance file for AI and automated tool use.
-- [LICENSE](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/LICENSE): the repository's licensing terms.
+- [Programme_Operating_and_Reporting_Map.md](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Programme_Operating_and_Reporting_Map.md): an operational map showing how the repository's guidance relates to broader programme design, reporting, capability assessment, and decision-making.
+- [Champions Resource Map](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Champions_Resource_Map.md): routes customer and employee barriers to the relevant Double-FW guidance, decision owner and expected evidence.
+- [AGENTS.md](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/AGENTS.md): this governance file for AI and automated tool use.
+- [LICENSE](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/LICENSE): the repository's licensing terms.
 
 Additional support materials in the resource pack folder:
 - [Accessibility-Champions-RAG-and-Prompts/README.md](https://github.com/Double-FW/Accessibility-Champions/blob/main/Accessibility-Champions-RAG-and-Prompts/README.md): overview of the downloadable programme-management pack.
@@ -835,7 +831,7 @@ Agents MUST preserve the distinction between these documents and avoid treating 
 
 ## License and legal framing
 
-The repository is licensed under the MIT License, as stated in [LICENSE](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/LICENSE).
+The repository is licensed under the MIT License, as stated in [LICENSE](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/LICENSE).
 
 Agents MUST observe the repository's actual licensing terms rather than inventing or substituting another license. In particular:
 - the repository content and associated materials are governed by the MIT License unless a separate source or file explicitly states otherwise;
@@ -991,7 +987,7 @@ This file should remain concise, readable, and operationally useful. It should b
 
 This repository is best treated as a governance and organisational design reference for accessibility champions networks, programme management, and organisational capability development. Agent behavior should therefore be conservative, evidence-based, and explicit about uncertainty.
 
-The repository includes strategic guidance, peer-learning context, programme operating logic, and supporting RAG/prompt materials. The repository is MIT-licensed under [LICENSE](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/LICENSE). This file sets intended operational rails for AI use of the repository. It does not claim enforcement, legal authority, or runtime capability.
+The repository includes strategic guidance, peer-learning context, programme operating logic, and supporting RAG/prompt materials. The repository is MIT-licensed under [LICENSE](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/LICENSE). This file sets intended operational rails for AI use of the repository. It does not claim enforcement, legal authority, or runtime capability.
 
 
 ## Maintenance record
@@ -1005,9 +1001,9 @@ The repository includes strategic guidance, peer-learning context, programme ope
 
 ## S004 — LICENSE
 
-**Source:** [LICENSE](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/LICENSE)
+**Source:** [LICENSE](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/LICENSE)
 
-**Revision:** `510feb8158be47a445b7d7b39c89c9c51f50fa49`
+**Revision:** `2400a998f98557c5892ae69219196a3f154be76a`
 
 **Original Git blob:** `14a8ed43d478e8bf5a3c0af35d2e89554f7667c5`
 
@@ -1042,9 +1038,9 @@ SOFTWARE.
 
 ## S005 — CAN_Connecting_Accessibility_Champions_Networks.md
 
-**Source:** [CAN_Connecting_Accessibility_Champions_Networks.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/CAN_Connecting_Accessibility_Champions_Networks.md)
+**Source:** [CAN_Connecting_Accessibility_Champions_Networks.md](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/CAN_Connecting_Accessibility_Champions_Networks.md)
 
-**Revision:** `510feb8158be47a445b7d7b39c89c9c51f50fa49`
+**Revision:** `2400a998f98557c5892ae69219196a3f154be76a`
 
 **Original Git blob:** `3788cdbb5cb6d9ec1762b0cac0c9c05923667b39`
 
@@ -1226,9 +1222,9 @@ Attendance figures cannot establish accessibility conformance, reduced burnout o
 
 ## S006 — Programme_Operating_and_Reporting_Map.md
 
-**Source:** [Programme_Operating_and_Reporting_Map.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Programme_Operating_and_Reporting_Map.md)
+**Source:** [Programme_Operating_and_Reporting_Map.md](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Programme_Operating_and_Reporting_Map.md)
 
-**Revision:** `510feb8158be47a445b7d7b39c89c9c51f50fa49`
+**Revision:** `2400a998f98557c5892ae69219196a3f154be76a`
 
 **Original Git blob:** `7a09b1fff558afcb5f0a158b0d89b3b3b665c2d2`
 
@@ -1241,7 +1237,7 @@ This is an editorial routing guide, not an adopted operating model. Use the four
 - [AI Accessibility Maturity Model](https://github.com/Double-FW/AI-Accessibility-Maturity-Model)
 - [Accessibility Champions](https://github.com/Double-FW/Accessibility-Champions)
 
-Use the [Champions Resource Map](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Champions_Resource_Map.md) to take the next step on a specific customer or employee barrier. It links shared programme decisions to specialist guidance and evidence.
+Use the [Champions Resource Map](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Champions_Resource_Map.md) to take the next step on a specific customer or employee barrier. It links shared programme decisions to specialist guidance and evidence.
 
 
 ## Which resource supports which decision?
@@ -1313,11 +1309,11 @@ Use policy human/AI RACIs together where AI is involved. An agent can organise r
 
 ## S007 — Champions_Resource_Map.md
 
-**Source:** [Champions_Resource_Map.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Champions_Resource_Map.md)
+**Source:** [Champions_Resource_Map.md](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Champions_Resource_Map.md)
 
-**Revision:** `510feb8158be47a445b7d7b39c89c9c51f50fa49`
+**Revision:** `2400a998f98557c5892ae69219196a3f154be76a`
 
-**Original Git blob:** `3da4813de4567a6751a3927766f0fc6fb187799a`
+**Original Git blob:** `0cdbda8b480275e8d00b10a224021ecd50099a32`
 
 ---
 title: "Growing a champions network for customer and employee experience"
@@ -1330,18 +1326,18 @@ license: "MIT"
 
 # Growing a champions network for customer and employee experience
 
-Use this map with the [Accessibility Champions Network Guidance](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Accessibility-Champions-Network-Guidance.md). Start with a barrier people encounter, agree which team can change it and choose the resource that helps with the next decision. A network can use the same approach for both customer and employee experiences while following the different routes available to each group.
+Use this map with the [Accessibility Champions Network Guidance](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Accessibility-Champions-Network-Guidance.md). Start with a barrier people encounter, agree which team can change it and choose the resource that helps with the next decision. A network can use the same approach for both customer and employee experiences while following the different routes available to each group.
 
 ## Contents
 
-- [Start with an experience](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Champions_Resource_Map.md#start-with-an-experience)
-- [Grow the network through everyday work](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Champions_Resource_Map.md#grow-the-network-through-everyday-work)
-- [Organisational policy, commitments, brand values and principles](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Champions_Resource_Map.md#organisational-policy-commitments-brand-values-and-principles)
-- [Regulatory frameworks](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Champions_Resource_Map.md#regulatory-frameworks)
-- [Inclusive employment practices](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Champions_Resource_Map.md#inclusive-employment-practices)
-- [Accessibility practitioner development](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Champions_Resource_Map.md#accessibility-practitioner-development)
-- [Apply the resources to two example journeys](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Champions_Resource_Map.md#apply-the-resources-to-two-example-journeys)
-- [Review progress and share learning](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Champions_Resource_Map.md#review-progress-and-share-learning)
+- [Start with an experience](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Champions_Resource_Map.md#start-with-an-experience)
+- [Grow the network through everyday work](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Champions_Resource_Map.md#grow-the-network-through-everyday-work)
+- [Organisational policy, commitments, brand values and principles](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Champions_Resource_Map.md#organisational-policy-commitments-brand-values-and-principles)
+- [Regulatory frameworks](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Champions_Resource_Map.md#regulatory-frameworks)
+- [Inclusive employment practices](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Champions_Resource_Map.md#inclusive-employment-practices)
+- [Accessibility practitioner development](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Champions_Resource_Map.md#accessibility-practitioner-development)
+- [Apply the resources to two example journeys](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Champions_Resource_Map.md#apply-the-resources-to-two-example-journeys)
+- [Review progress and share learning](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Champions_Resource_Map.md#review-progress-and-share-learning)
 
 ## Start with an experience
 
@@ -1351,7 +1347,7 @@ Use this map with the [Accessibility Champions Network Guidance](https://github.
 | Employees encounter a barrier in recruitment, a workplace, an internal tool or an event | Find a usable interim route and record the recurring system or process barrier through an agreed channel. Give employees a say in what would work. | The responsible team in HR, IT, facilities, internal communications or event delivery owns the fix. Individual requests go through the appropriate confidential route. |
 | A barrier affects both groups or appears across several teams | Trace the common dependency, such as a supplier, design pattern or process. Show the different consequences for customers and employees. | The network manager brings the teams and specialist support together. The sponsor or delegated decision owner resolves funding or ownership barriers. |
 
-A champion can help someone find the right route, capture enough context to make the problem actionable, bring in expertise and follow up on the result. Operational owners remain accountable for delivery. Give disabled people accessible ways to contribute to the framing, decisions and evaluation. Agree the purpose and handling of any evidence before it is collected. [Programme Operating and Reporting Map](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Programme_Operating_and_Reporting_Map.md#programme-record-for-accountable-review)
+A champion can help someone find the right route, capture enough context to make the problem actionable, bring in expertise and follow up on the result. Operational owners remain accountable for delivery. Give disabled people accessible ways to contribute to the framing, decisions and evaluation. Agree the purpose and handling of any evidence before it is collected. [Programme Operating and Reporting Map](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Programme_Operating_and_Reporting_Map.md#programme-record-for-accountable-review)
 
 ## Grow the network through everyday work
 
@@ -1373,7 +1369,7 @@ A champion can help someone find the right route, capture enough context to make
 | [LGIR+S Agentic Experience Principles](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/docs/adoption-runbook.md) | Review a task where an AI agent proposes, changes or carries out actions for customers or employees. | Realistic tests of whether people can tell what happened, direct or stop the agent, question a result, recover and achieve a satisfactory outcome. |
 | [POURS for Branding Systems and Customer Experience](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/Satisfactory_Customer_Experience_Outcomes.md) | Turn a brand promise into what someone should be able to do and how the experience should feel. | A representative customer task and evidence of access, effort, confidence, choice or recovery. Use the same questions for internal services where they fit the employee's task. [Complaints and recovery](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/Complaints_Recovery_and_Continuous_Improvement.md) |
 | [Mapping Accessibility Maturity to an ESG Model](https://github.com/Double-FW/Mapping-Accessibility-Maturity-to-an-ESG-Model-/blob/main/ESG_Inclusion_Strategy_and_Business_Intelligence_Playbook.md) | Connect recurring barriers and capability needs with leadership investment and responsible reporting. | A proposal with the affected people, evidence, decision owner and intended outcome. Retain scope and uncertainty when reporting progress. |
-| [Inclusive Product Design Principles](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/main/UX_Practice_From_Principles_to_People.md) | Coach teams through design choices for customer products or internal tools, including how people understand and use them visually and nonvisually. | A design review grounded in the task, the cues people rely on, the available input and output modes and outcomes to check. |
+| [Design Thinking: design practice (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/design-practice/from-intent-to-design.md) | Coach teams through design choices for customer products or internal tools, including how people understand and use them visually and nonvisually. | A design review grounded in the task, the cues people rely on, the available input and output modes and outcomes to check. |
 
 ## Regulatory frameworks
 
@@ -1398,7 +1394,7 @@ Use these resources to prepare questions for the policy, legal, compliance or se
 
 ## Accessibility practitioner development
 
-Use [The Little Book of Accessibility](https://github.com/Double-FW/The-Little-Book-of-Accessibility) for the wider practice of inclusive design, accessibility strategy and organisational change. A practitioner can use its [inclusive design management guidance](https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Inclusive_Design_Management.md) to coach a team on translating values into requirements or reviewing a design decision. Use real tasks in champion learning sessions and use [CAN](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/CAN_Connecting_Accessibility_Champions_Networks.md) for peer learning across organisations.
+Use [The Little Book of Accessibility](https://github.com/Double-FW/The-Little-Book-of-Accessibility) for the wider practice of inclusive design, accessibility strategy and organisational change. A practitioner can use its [inclusive design management guidance](https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Inclusive_Design_Management.md) to coach a team on translating values into requirements or reviewing a design decision. Use real tasks in champion learning sessions and use [CAN](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/CAN_Connecting_Accessibility_Champions_Networks.md) for peer learning across organisations.
 
 ## Apply the resources to two example journeys
 
@@ -1423,7 +1419,7 @@ Track network reach and capability alongside changes in real tasks. Compare the 
 - **Customer and employee experience.** For each task, report completion, recovery, effort or support needed, and what people said about the experience. Keep the two audiences visible and explain who or what the evidence covers.
 - **Next decision.** Record what to retain or change, who owns it and when the team will check again. Share the minimum evidence needed for the decision. Follow the data ethics guidance when aggregating or sharing sensitive findings.
 
-Record the source used, the local decision owner and the observed result in the existing [programme record](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Programme_Operating_and_Reporting_Map.md#programme-record-for-accountable-review). For AI-assisted work, start with [AGENTS.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/AGENTS.md) and retrieve only the sources relevant to the task. Keep organisational decisions with the appropriate people.
+Record the source used, the local decision owner and the observed result in the existing [programme record](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Programme_Operating_and_Reporting_Map.md#programme-record-for-accountable-review). For AI-assisted work, start with [AGENTS.md](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/AGENTS.md) and retrieve only the sources relevant to the task. Keep organisational decisions with the appropriate people.
 
 
 ---

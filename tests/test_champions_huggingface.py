@@ -88,7 +88,7 @@ class ChampionsSyncTests(unittest.TestCase):
         rag=next(r for r in docs if r['source_path']==exporter.RAG)
         self.assertEqual(rag['source_temporal_scope'],'support_pack_at_pinned_source_revision')
         self.assertTrue(rag['embedded_snapshot_commit'])
-        self.assertIn('license: "MIT"',rag['text'])
+        self.assertEqual(exporter.metadata(rag['text'])['license'], 'MIT')
         self.assertNotIn('CC-BY-4.0',rag['text'])
         self.assertIn('## S005 — CAN_Connecting_Accessibility_Champions_Networks.md',rag['text'])
         self.assertIn('## S006 — Programme_Operating_and_Reporting_Map.md',rag['text'])
