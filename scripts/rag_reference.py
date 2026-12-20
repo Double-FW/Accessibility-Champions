@@ -125,6 +125,8 @@ Source revision: `{commit}`. Prepared {prepared}. This edition uses current sele
 
 Canonical files outside this folder remain the authoring sources. When one changes, regenerate the three reference files with `python scripts/rag_reference.py --repository {repository} --source-commit SOURCE_COMMIT --prepared YYYY-MM-DD` from the repository root, using the exact commit containing those source bytes. The dataset export checks that selected-source hashes and complete compiled bodies still match before publication. A stale reference must be refreshed; it is not silently labelled current.
 '''
+    if repository == 'Double-FW/Accessibility-Champions':
+        orientation += '\nUse the [retrieval assurance package](assurance/README.md) as an alternative pinned, review-only retrieval view. Do not index its chunks alongside the compiled reference as independent evidence.\n'
     return {folder + '/RAG_Reference.md': reference,
             folder + '/Source_Coverage.md': coverage + lookup,
             folder + '/README.md': orientation}
