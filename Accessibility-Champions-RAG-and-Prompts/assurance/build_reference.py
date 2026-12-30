@@ -15,6 +15,8 @@ def candidates(rev):
 def build(revision):
     rev=git('rev-parse','--verify',revision+'^{commit}').decode().strip()
     approved={s['path'] for s in CONFIG['sources']} | set(CONFIG['reviewed_exclusions'])
+    # Retired paths are reviewed only at the exact historical snapshot revision.
+    approved |= set(CONFIG.get('historical_reviewed_exclusions', {}).get(rev, []))
     if candidates(rev)!=approved:
         raise ValueError('Source eligibility changed; review source_selection.json: '+str(sorted(candidates(rev)^approved)))
     entries=[dict(s,git_blob=blob(rev,s['path'])) for s in CONFIG['sources']]

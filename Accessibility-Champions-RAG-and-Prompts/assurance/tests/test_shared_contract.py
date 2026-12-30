@@ -22,6 +22,20 @@ class SharedContract(unittest.TestCase):
         with patch.object(b,'candidates',return_value=original|{'new-domain/unreviewed-new-guide.md'}):
             with self.assertRaises(ValueError):b.build('HEAD')
             self.assertFalse(b.freshness('HEAD'))
+    def test_retired_navigation_is_reviewed_only_at_pinned_revision(self):
+        old=json.loads((P/'Source_Inventory.json').read_text())
+        legacy='RAG-and-Prompts/ReadMe.md'
+        # Check the committed historical inventory (not a regenerated corpus).
+        self.assertIn(legacy,b.CONFIG['historical_reviewed_exclusions'][old['source_revision']])
+        self.assertNotIn(legacy,b.CONFIG['reviewed_exclusions'])
+        current=b.candidates('HEAD')
+        self.assertNotIn(legacy,current)
+        self.assertFalse((b.ROOT/legacy).exists())
+        self.assertEqual(old,b.build(old['source_revision']))
+        self.assertTrue(b.freshness('HEAD'))
+        # Reintroduction is a new eligibility change, not a silent exclusion.
+        with patch.object(b,'candidates',return_value=current|{legacy}):
+            with self.assertRaises(ValueError):b.build('HEAD')
     def test_nonmapping_yaml(self):
         # Unsupported non-mapping metadata fails rather than upgrading status.
         with self.assertRaises(ValueError):c.split_frontmatter(['---','- draft','---'])
