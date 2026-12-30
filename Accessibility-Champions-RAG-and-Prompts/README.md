@@ -1,6 +1,6 @@
 # Accessibility Champions reference and activity resources
 
-Start with [activities and example prompts](Programme_Management_Activities_and_Prompts.md) for eight activities and sixteen illustrative prompts. Use the [RAG reference](RAG_Reference.md) or retrieve the relevant owning source with its context. [Source coverage](Source_Coverage.md) lists the 7 selected sources, exact revision, byte/blob hashes and heading lookup.
+New to using these resources? Start with [activities and example prompts](Programme_Management_Activities_and_Prompts.md) for eight activities, sixteen illustrative prompts and four additional situations. Choose an activity, attach the [reference](RAG_Reference.md) if your AI tool supports it, and follow the steps and shared instructions in the guide. If you cannot attach it, the guide explains how to use a relevant passage instead. [Source coverage](Source_Coverage.md) lists the 7 selected sources, exact revision, byte/blob hashes and heading lookup.
 
 Source revision: `2400a998f98557c5892ae69219196a3f154be76a`. Prepared 2026-12-20. This edition uses current selected MIT source material while preserving original source dates and third-party boundaries. Earlier reference editions remain in Git history. No separate source-copy folder, implemented workflow, audience study or programme outcome is claimed.
 
