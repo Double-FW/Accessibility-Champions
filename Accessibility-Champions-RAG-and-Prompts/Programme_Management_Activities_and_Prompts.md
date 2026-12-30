@@ -1,7 +1,8 @@
 # Accessibility Champions: human-managed accessibility programme activities and prompts
 
-**Updated:** 17 December 2026  
-**Reference source revision:** `510feb8158be47a445b7d7b39c89c9c51f50fa49` ([source files](https://github.com/Double-FW/Accessibility-Champions/tree/510feb8158be47a445b7d7b39c89c9c51f50fa49)). The activities were originally prepared on 20 November 2026 and have been reviewed against this later reference edition.
+**Updated:** 30 December 2026
+
+**Reference source revision:** `2400a998f98557c5892ae69219196a3f154be76a` ([source files](https://github.com/Double-FW/Accessibility-Champions/tree/2400a998f98557c5892ae69219196a3f154be76a)). The activities were originally prepared on 20 November 2026, revised for plain English on 17 December and their source routes checked against this reference edition.
 
 These activities are for anyone helping to establish or support an accessibility champions network. You can use them on your own, with an informal group or as part of an established programme.
 

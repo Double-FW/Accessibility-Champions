@@ -1,18 +1,18 @@
 # Source coverage for Accessibility Champions
 
-Source revision: `510feb8158be47a445b7d7b39c89c9c51f50fa49`. Prepared 2026-12-11.
+Source revision: `2400a998f98557c5892ae69219196a3f154be76a`. Prepared 2026-12-20.
 
 This register covers 7 selected knowledge/governance/rights files, not every tracked file. Canonical source bodies are complete in the RAG reference with the disclosed navigation transformation. SHA-256 and Git blob hashes below identify the original UTF-8 bytes before transformation. Hash agreement establishes source correspondence, not truth, currency, approval or effectiveness. External linked contents, Git history and the derived pack itself are outside this source set.
 
 | Source ID | Canonical source at pinned revision | Bytes | Git blob SHA | SHA-256 |
 | --- | --- | ---: | --- | --- |
-| S001 | [Accessibility-Champions-Network-Guidance.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Accessibility-Champions-Network-Guidance.md) | 19357 | `3810f86633e93b520705ae0adb20007e3e3dfda7` | `38f8a3765f74740ff05123dd993185aff3517387379544d8e9c590f1807d91a1` |
-| S002 | [README.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/README.md) | 12413 | `549971622e284b40e8d5cc4fd1345e7c1b6bfab9` | `1a475928959d32582d7d4da528e5610f37ad33cb5cd4881b54bd736218bd85ab` |
-| S003 | [AGENTS.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/AGENTS.md) | 15217 | `1322abf61aff15e65801bd28872a92c3c72d0a2b` | `02f1715f807e6bf142a28a4d3f76afca8a1e5f28a3aba3144068a20df0f97afc` |
-| S004 | [LICENSE](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/LICENSE) | 1066 | `14a8ed43d478e8bf5a3c0af35d2e89554f7667c5` | `3cbaae77c6486b1d262cf7ff79cbcb4be21205fdcf09bea8e9375ae94973619e` |
-| S005 | [CAN_Connecting_Accessibility_Champions_Networks.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/CAN_Connecting_Accessibility_Champions_Networks.md) | 14186 | `3788cdbb5cb6d9ec1762b0cac0c9c05923667b39` | `e337da98dd5966cd13e686a95fc8fd1f8aefd2f36dbfd639298addb85dd90417` |
-| S006 | [Programme_Operating_and_Reporting_Map.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Programme_Operating_and_Reporting_Map.md) | 8305 | `7a09b1fff558afcb5f0a158b0d89b3b3b665c2d2` | `0f9c378d4d4a1d26e577370bba1daceca2faf6fed1d4b30d2535205cd59e36eb` |
-| S007 | [Champions_Resource_Map.md](https://github.com/Double-FW/Accessibility-Champions/blob/510feb8158be47a445b7d7b39c89c9c51f50fa49/Champions_Resource_Map.md) | 17117 | `3da4813de4567a6751a3927766f0fc6fb187799a` | `a17b6e99f800a2b85dead461063c3c2da20ec9c717eccf7111d2bf1ec2896ea5` |
+| S001 | [Accessibility-Champions-Network-Guidance.md](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Accessibility-Champions-Network-Guidance.md) | 19357 | `3810f86633e93b520705ae0adb20007e3e3dfda7` | `38f8a3765f74740ff05123dd993185aff3517387379544d8e9c590f1807d91a1` |
+| S002 | [README.md](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/README.md) | 12413 | `549971622e284b40e8d5cc4fd1345e7c1b6bfab9` | `1a475928959d32582d7d4da528e5610f37ad33cb5cd4881b54bd736218bd85ab` |
+| S003 | [AGENTS.md](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/AGENTS.md) | 15217 | `1322abf61aff15e65801bd28872a92c3c72d0a2b` | `02f1715f807e6bf142a28a4d3f76afca8a1e5f28a3aba3144068a20df0f97afc` |
+| S004 | [LICENSE](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/LICENSE) | 1066 | `14a8ed43d478e8bf5a3c0af35d2e89554f7667c5` | `3cbaae77c6486b1d262cf7ff79cbcb4be21205fdcf09bea8e9375ae94973619e` |
+| S005 | [CAN_Connecting_Accessibility_Champions_Networks.md](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/CAN_Connecting_Accessibility_Champions_Networks.md) | 14186 | `3788cdbb5cb6d9ec1762b0cac0c9c05923667b39` | `e337da98dd5966cd13e686a95fc8fd1f8aefd2f36dbfd639298addb85dd90417` |
+| S006 | [Programme_Operating_and_Reporting_Map.md](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Programme_Operating_and_Reporting_Map.md) | 8305 | `7a09b1fff558afcb5f0a158b0d89b3b3b665c2d2` | `0f9c378d4d4a1d26e577370bba1daceca2faf6fed1d4b30d2535205cd59e36eb` |
+| S007 | [Champions_Resource_Map.md](https://github.com/Double-FW/Accessibility-Champions/blob/2400a998f98557c5892ae69219196a3f154be76a/Champions_Resource_Map.md) | 17125 | `0cdbda8b480275e8d00b10a224021ecd50099a32` | `0b7b8c58a7ba10623b12924f5aca40cc99c1b8b86182ebabdfc6f8e92690b31a` |
 
 ## Original heading lookup
 

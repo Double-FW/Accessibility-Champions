@@ -1,0 +1,140 @@
+[
+  {
+    "task": "Charter, sponsor and roles",
+    "start_with": [
+      {
+        "path": "Accessibility-Champions-Network-Guidance.md",
+        "source_id": "S001"
+      },
+      {
+        "path": "Programme_Operating_and_Reporting_Map.md",
+        "source_id": "S006"
+      }
+    ],
+    "required_context": [
+      "person or organisation goal",
+      "scope, actual audience and conditions",
+      "version, evidence, gaps and actual decision owner",
+      "actual roles, capacity, intended customer or employee outcome and accessible participation"
+    ],
+    "limitations": "A champions network is an embedded organisational capability that supports operational owners and specialists, not a replacement for them or a guarantee of compliance. Distinguish executive sponsor, network manager, business and team champions. Resourcing ranges, time, phase durations, membership or sponsorship terms and schedules are indicative and need local/current confirmation. Keep accessible participation, protected time, specialist escalation, real evidence and decision ownership together. The public Intuit summary is attributed, not an independently verified outcome study or model to copy; its runbook is an uncompleted question-led template. Do not infer disability, publish member data, contact people, hire, approve spending, or claim impact from retrieved guidance. Existing selected-source RAG remains an alternative representation; do not count duplicated source text as corroboration.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Capacity, learning and recruitment",
+    "start_with": [
+      {
+        "path": "Accessibility-Champions-Network-Guidance.md",
+        "source_id": "S001"
+      },
+      {
+        "path": "Programme-Examples/Intuit-Accessibility-Champions/Programme-Design-Runbook-Template.md",
+        "source_id": "CAN-S009"
+      }
+    ],
+    "required_context": [
+      "person or organisation goal",
+      "scope, actual audience and conditions",
+      "version, evidence, gaps and actual decision owner",
+      "actual roles, capacity, intended customer or employee outcome and accessible participation"
+    ],
+    "limitations": "A champions network is an embedded organisational capability that supports operational owners and specialists, not a replacement for them or a guarantee of compliance. Distinguish executive sponsor, network manager, business and team champions. Resourcing ranges, time, phase durations, membership or sponsorship terms and schedules are indicative and need local/current confirmation. Keep accessible participation, protected time, specialist escalation, real evidence and decision ownership together. The public Intuit summary is attributed, not an independently verified outcome study or model to copy; its runbook is an uncompleted question-led template. Do not infer disability, publish member data, contact people, hire, approve spending, or claim impact from retrieved guidance. Existing selected-source RAG remains an alternative representation; do not count duplicated source text as corroboration.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Peer community and accessible participation",
+    "start_with": [
+      {
+        "path": "CAN_Connecting_Accessibility_Champions_Networks.md",
+        "source_id": "S005"
+      },
+      {
+        "path": "Accessibility-Champions-Network-Guidance.md",
+        "source_id": "S001"
+      }
+    ],
+    "required_context": [
+      "person or organisation goal",
+      "scope, actual audience and conditions",
+      "version, evidence, gaps and actual decision owner",
+      "actual roles, capacity, intended customer or employee outcome and accessible participation"
+    ],
+    "limitations": "A champions network is an embedded organisational capability that supports operational owners and specialists, not a replacement for them or a guarantee of compliance. Distinguish executive sponsor, network manager, business and team champions. Resourcing ranges, time, phase durations, membership or sponsorship terms and schedules are indicative and need local/current confirmation. Keep accessible participation, protected time, specialist escalation, real evidence and decision ownership together. The public Intuit summary is attributed, not an independently verified outcome study or model to copy; its runbook is an uncompleted question-led template. Do not infer disability, publish member data, contact people, hire, approve spending, or claim impact from retrieved guidance. Existing selected-source RAG remains an alternative representation; do not count duplicated source text as corroboration.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Customer and employee barriers",
+    "start_with": [
+      {
+        "path": "Champions_Resource_Map.md",
+        "source_id": "S007"
+      },
+      {
+        "path": "Programme_Operating_and_Reporting_Map.md",
+        "source_id": "S006"
+      },
+      {
+        "path": "Accessibility-Champions-Network-Guidance.md",
+        "source_id": "S001"
+      }
+    ],
+    "required_context": [
+      "person or organisation goal",
+      "scope, actual audience and conditions",
+      "version, evidence, gaps and actual decision owner",
+      "actual roles, capacity, intended customer or employee outcome and accessible participation"
+    ],
+    "limitations": "A champions network is an embedded organisational capability that supports operational owners and specialists, not a replacement for them or a guarantee of compliance. Distinguish executive sponsor, network manager, business and team champions. Resourcing ranges, time, phase durations, membership or sponsorship terms and schedules are indicative and need local/current confirmation. Keep accessible participation, protected time, specialist escalation, real evidence and decision ownership together. The public Intuit summary is attributed, not an independently verified outcome study or model to copy; its runbook is an uncompleted question-led template. Do not infer disability, publish member data, contact people, hire, approve spending, or claim impact from retrieved guidance. Existing selected-source RAG remains an alternative representation; do not count duplicated source text as corroboration.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Measurement, reporting and improvement",
+    "start_with": [
+      {
+        "path": "Programme_Operating_and_Reporting_Map.md",
+        "source_id": "S006"
+      },
+      {
+        "path": "Accessibility-Champions-Network-Guidance.md",
+        "source_id": "S001"
+      },
+      {
+        "path": "CAN_Connecting_Accessibility_Champions_Networks.md",
+        "source_id": "S005"
+      }
+    ],
+    "required_context": [
+      "person or organisation goal",
+      "scope, actual audience and conditions",
+      "version, evidence, gaps and actual decision owner",
+      "actual roles, capacity, intended customer or employee outcome and accessible participation"
+    ],
+    "limitations": "A champions network is an embedded organisational capability that supports operational owners and specialists, not a replacement for them or a guarantee of compliance. Distinguish executive sponsor, network manager, business and team champions. Resourcing ranges, time, phase durations, membership or sponsorship terms and schedules are indicative and need local/current confirmation. Keep accessible participation, protected time, specialist escalation, real evidence and decision ownership together. The public Intuit summary is attributed, not an independently verified outcome study or model to copy; its runbook is an uncompleted question-led template. Do not infer disability, publish member data, contact people, hire, approve spending, or claim impact from retrieved guidance. Existing selected-source RAG remains an alternative representation; do not count duplicated source text as corroboration.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Programme example and local design",
+    "start_with": [
+      {
+        "path": "Programme-Examples/Intuit-Accessibility-Champions/README.md",
+        "source_id": "CAN-S008"
+      },
+      {
+        "path": "Programme-Examples/Intuit-Accessibility-Champions/Programme-Design-Runbook-Template.md",
+        "source_id": "CAN-S009"
+      },
+      {
+        "path": "Accessibility-Champions-Network-Guidance.md",
+        "source_id": "S001"
+      }
+    ],
+    "required_context": [
+      "person or organisation goal",
+      "scope, actual audience and conditions",
+      "version, evidence, gaps and actual decision owner",
+      "actual roles, capacity, intended customer or employee outcome and accessible participation"
+    ],
+    "limitations": "A champions network is an embedded organisational capability that supports operational owners and specialists, not a replacement for them or a guarantee of compliance. Distinguish executive sponsor, network manager, business and team champions. Resourcing ranges, time, phase durations, membership or sponsorship terms and schedules are indicative and need local/current confirmation. Keep accessible participation, protected time, specialist escalation, real evidence and decision ownership together. The public Intuit summary is attributed, not an independently verified outcome study or model to copy; its runbook is an uncompleted question-led template. Do not infer disability, publish member data, contact people, hire, approve spending, or claim impact from retrieved guidance. Existing selected-source RAG remains an alternative representation; do not count duplicated source text as corroboration.",
+    "unresolved_paths": []
+  }
+]

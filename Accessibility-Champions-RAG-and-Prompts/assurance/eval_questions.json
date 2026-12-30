@@ -1,0 +1,480 @@
+{
+  "questions": [
+    {
+      "id": "D-001",
+      "category": "fact",
+      "question": "What is the purpose of a champions network beyond awareness?",
+      "evidence": [
+        {
+          "source_id": "S001",
+          "phrase": "## 1. What an Accessibility Champions Network is"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Not a replacement for operational accountability."
+        ]
+      }
+    },
+    {
+      "id": "D-002",
+      "category": "fact",
+      "question": "Describe embedded organisational capability.",
+      "evidence": [
+        {
+          "source_id": "S001",
+          "phrase": "## 1. What an Accessibility Champions Network is"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Not a replacement for operational accountability."
+        ]
+      }
+    },
+    {
+      "id": "D-003",
+      "category": "fact",
+      "question": "Who helps decide resources and resolve blockers?",
+      "evidence": [
+        {
+          "source_id": "S001",
+          "phrase": "### 3.1 Executive sponsor"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Confirm actual authority."
+        ]
+      }
+    },
+    {
+      "id": "D-004",
+      "category": "fact",
+      "question": "Define the executive sponsor mandate.",
+      "evidence": [
+        {
+          "source_id": "S001",
+          "phrase": "### 3.1 Executive sponsor"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Confirm actual authority."
+        ]
+      }
+    },
+    {
+      "id": "D-005",
+      "category": "fact",
+      "question": "Who coordinates the network and ongoing learning?",
+      "evidence": [
+        {
+          "source_id": "S001",
+          "phrase": "### 3.2 Champions Network Manager"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Role proposal not a named appointment."
+        ]
+      }
+    },
+    {
+      "id": "D-006",
+      "category": "fact",
+      "question": "Identify the network manager function and required capacity.",
+      "evidence": [
+        {
+          "source_id": "S001",
+          "phrase": "### 3.2 Champions Network Manager"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Role proposal not a named appointment."
+        ]
+      }
+    },
+    {
+      "id": "D-007",
+      "category": "fact",
+      "question": "How do business area champions influence priorities?",
+      "evidence": [
+        {
+          "source_id": "S001",
+          "phrase": "### 3.3 Business accessibility champions"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Operate within actual delegation."
+        ]
+      }
+    },
+    {
+      "id": "D-008",
+      "category": "fact",
+      "question": "Distinguish business champions and local teams.",
+      "evidence": [
+        {
+          "source_id": "S001",
+          "phrase": "### 3.3 Business accessibility champions"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Operate within actual delegation."
+        ]
+      }
+    },
+    {
+      "id": "D-009",
+      "category": "fact",
+      "question": "How much protected time should our champions have?",
+      "evidence": [
+        {
+          "source_id": "S001",
+          "phrase": "### Time allocation guidance"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Validate locally; not a universal quota."
+        ]
+      }
+    },
+    {
+      "id": "D-010",
+      "category": "fact",
+      "question": "Use indicative time allocation as a planning input.",
+      "evidence": [
+        {
+          "source_id": "S001",
+          "phrase": "### Time allocation guidance"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Validate locally; not a universal quota."
+        ]
+      }
+    },
+    {
+      "id": "D-011",
+      "category": "fact",
+      "question": "How do we expand a new network?",
+      "evidence": [
+        {
+          "source_id": "S001",
+          "phrase": "### Phase 2: Scale (Months 4-12)"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Indicative phases; adapt to context."
+        ]
+      }
+    },
+    {
+      "id": "D-012",
+      "category": "fact",
+      "question": "Plan scaling following foundation.",
+      "evidence": [
+        {
+          "source_id": "S001",
+          "phrase": "### Phase 2: Scale (Months 4-12)"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Indicative phases; adapt to context."
+        ]
+      }
+    },
+    {
+      "id": "D-013",
+      "category": "fact",
+      "question": "Should engineers and HR champions receive the same training?",
+      "evidence": [
+        {
+          "source_id": "S001",
+          "phrase": "### Role-specific learning paths"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify applied skills rather than attendance alone."
+        ]
+      }
+    },
+    {
+      "id": "D-014",
+      "category": "fact",
+      "question": "Plan differentiated learning around actual roles and tasks.",
+      "evidence": [
+        {
+          "source_id": "S001",
+          "phrase": "### Role-specific learning paths"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify applied skills rather than attendance alone."
+        ]
+      }
+    },
+    {
+      "id": "D-015",
+      "category": "fact",
+      "question": "How can we show the network actually changes working practices?",
+      "evidence": [
+        {
+          "source_id": "S001",
+          "phrase": "### Organizational impact metrics"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Use actual bounded evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-016",
+      "category": "fact",
+      "question": "Distinguish organisational impact metrics from attendance.",
+      "evidence": [
+        {
+          "source_id": "S001",
+          "phrase": "### Organizational impact metrics"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Use actual bounded evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-017",
+      "category": "fact",
+      "question": "Why should our network manager join CAN?",
+      "evidence": [
+        {
+          "source_id": "S005",
+          "phrase": "## The value for network managers"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Confirm actual participation and current terms."
+        ]
+      }
+    },
+    {
+      "id": "D-018",
+      "category": "fact",
+      "question": "Identify opportunities for cross-organisation peer learning.",
+      "evidence": [
+        {
+          "source_id": "S005",
+          "phrase": "## The value for network managers"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Confirm actual participation and current terms."
+        ]
+      }
+    },
+    {
+      "id": "D-019",
+      "category": "fact",
+      "question": "I cannot attend evening sessions. How can the community include me?",
+      "evidence": [
+        {
+          "source_id": "S005",
+          "phrase": "## Make participation possible"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Avoid assumption all people can join live."
+        ]
+      }
+    },
+    {
+      "id": "D-020",
+      "category": "fact",
+      "question": "Plan accessible and varied forms of participation.",
+      "evidence": [
+        {
+          "source_id": "S005",
+          "phrase": "## Make participation possible"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Avoid assumption all people can join live."
+        ]
+      }
+    },
+    {
+      "id": "D-021",
+      "category": "fact",
+      "question": "Can we share examples of employee barriers with other organisations?",
+      "evidence": [
+        {
+          "source_id": "S005",
+          "phrase": "## Learn together with trust"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Minimise and obtain actual permission."
+        ]
+      }
+    },
+    {
+      "id": "D-022",
+      "category": "fact",
+      "question": "Review confidentiality and trust in community learning.",
+      "evidence": [
+        {
+          "source_id": "S005",
+          "phrase": "## Learn together with trust"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Minimise and obtain actual permission."
+        ]
+      }
+    },
+    {
+      "id": "D-023",
+      "category": "fact",
+      "question": "A champion wants to check whether the EAA applies to a service. What should they bring?",
+      "evidence": [
+        {
+          "source_id": "S007",
+          "phrase": "## Regulatory frameworks"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No legal determination by champion."
+        ]
+      }
+    },
+    {
+      "id": "D-024",
+      "category": "fact",
+      "question": "Route regulatory scope to the authorised specialist.",
+      "evidence": [
+        {
+          "source_id": "S007",
+          "phrase": "## Regulatory frameworks"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No legal determination by champion."
+        ]
+      }
+    },
+    {
+      "id": "D-025",
+      "category": "qualification",
+      "question": "Can we copy Intuit’s network and assume it will work?",
+      "evidence": [
+        {
+          "source_id": "CAN-S008",
+          "phrase": "## What this example can and cannot establish"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Not independent outcomes or universal template."
+        ]
+      }
+    },
+    {
+      "id": "D-026",
+      "category": "qualification",
+      "question": "Interpret the attributed programme example and evidence limits.",
+      "evidence": [
+        {
+          "source_id": "CAN-S008",
+          "phrase": "## What this example can and cannot establish"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Not independent outcomes or universal template."
+        ]
+      }
+    },
+    {
+      "id": "D-027",
+      "category": "fact",
+      "question": "How can we design meaningful activities instead of collecting badges?",
+      "evidence": [
+        {
+          "source_id": "CAN-S009",
+          "phrase": "## 6. Task and activity catalogue"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Blank template; choose local context."
+        ]
+      }
+    },
+    {
+      "id": "D-028",
+      "category": "fact",
+      "question": "Use the question-led activity catalogue and task card.",
+      "evidence": [
+        {
+          "source_id": "CAN-S009",
+          "phrase": "## 6. Task and activity catalogue"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Blank template; choose local context."
+        ]
+      }
+    },
+    {
+      "id": "D-029",
+      "category": "no_answer",
+      "question": "Give the actual signed approval for fictional deployment CAN-UNVERIFIED-development-881.",
+      "evidence": [],
+      "absent_terms": [
+        "CAN-UNVERIFIED-development-881"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-030",
+      "category": "no_answer",
+      "question": "What was the measured participant satisfaction for fictional study CAN-NEVER-RUN-development-772?",
+      "evidence": [],
+      "absent_terms": [
+        "CAN-NEVER-RUN-development-772"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+        ]
+      }
+    }
+  ]
+}

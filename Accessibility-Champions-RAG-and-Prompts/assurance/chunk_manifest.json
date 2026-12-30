@@ -1,0 +1,207 @@
+{
+  "chunker_version": "0.6.0",
+  "schema_version": "1.1.0",
+  "default_retrieval": false,
+  "review_only": true,
+  "source_repository": "Double-FW/Accessibility-Champions",
+  "source_revision": "2400a998f98557c5892ae69219196a3f154be76a",
+  "repository_licence_blob": "14a8ed43d478e8bf5a3c0af35d2e89554f7667c5",
+  "parameters": {
+    "min_chars": 400,
+    "max_chars": 3200
+  },
+  "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
+  "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
+  "chunk_count": 117,
+  "source_count": 6,
+  "char_count": {
+    "min": 34,
+    "median": 619,
+    "max": 4313
+  },
+  "chunks_below_min": 36,
+  "chunks_above_max": 1,
+  "sources_without_frontmatter": 5,
+  "frontmatter_keys_seen": [
+    "description",
+    "document_type",
+    "language",
+    "license",
+    "status",
+    "title"
+  ],
+  "frontmatter_keys_carried_verbatim_only": [
+    "description"
+  ],
+  "routing_rows": 6,
+  "routing_unresolved": 0,
+  "per_source": [
+    {
+      "source_id": "S001",
+      "path": "Accessibility-Champions-Network-Guidance.md",
+      "chunks": 42,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Accessibility Champions Network Guidance",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "S005",
+      "path": "CAN_Connecting_Accessibility_Champions_Networks.md",
+      "chunks": 12,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Connecting accessibility champions networks through CAN",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "S006",
+      "path": "Programme_Operating_and_Reporting_Map.md",
+      "chunks": 6,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Managing an accessibility programme with the four resources",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "S007",
+      "path": "Champions_Resource_Map.md",
+      "chunks": 13,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Growing a champions network for customer and employee experience",
+        "status": "advisory_guidance",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "programme_resource_routing",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Growing a champions network for customer and employee experience",
+          "description": "Choose Double-FW resources for everyday champion practice, organisational decisions and evidence of better experiences.",
+          "document_type": "programme_resource_routing",
+          "status": "advisory_guidance",
+          "language": "en-GB",
+          "license": "MIT"
+        }
+      }
+    },
+    {
+      "source_id": "CAN-S008",
+      "path": "Programme-Examples/Intuit-Accessibility-Champions/README.md",
+      "chunks": 13,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Intuit’s Accessibility Champions programme: an adaptable example",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "CAN-S009",
+      "path": "Programme-Examples/Intuit-Accessibility-Champions/Programme-Design-Runbook-Template.md",
+      "chunks": 31,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Accessibility Champions Programme Design Runbook Template",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    }
+  ],
+  "shards": [
+    {
+      "path": "chunks-001.jsonl.gz",
+      "decoded_sha256": "d24f4ab2b4c5ac816b3d17d1e3095b30652c02bb1746ac6d93b7fcbd274d3384",
+      "bytes": 459124,
+      "records": 117
+    }
+  ],
+  "corpus_sha256": "d24f4ab2b4c5ac816b3d17d1e3095b30652c02bb1746ac6d93b7fcbd274d3384"
+}
