@@ -28,3 +28,7 @@ If stale, review changed and newly eligible paths; rebuild with python build_ref
 [Repository licence](../../LICENSE); linked sources and third-party material retain their own rights. No current legal verification, semantic model run, live MCP/RAG service, answer-generation or real user outcomes are established here.
 
 This folder is linked from the restored existing resource-pack overview. Root README and AGENTS already link to that overview; their source bytes are retained to preserve the older pack’s source-identity contract.
+
+## Retired navigation path
+
+The legacy `RAG-and-Prompts/ReadMe.md` forwarding page was retired in the repository rationalisation. Use the [current resource-pack overview](../README.md) instead. The historical source-selection exclusion is scoped to the exact existing inventory revision; it is not a current exclusion or an ingestion source. The original pinned inventory, selected sources, chunks, evaluation fixtures and floors remain unchanged. If the obsolete path or any unreviewed candidate reappears, current eligibility validation requires review.
